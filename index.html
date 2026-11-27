@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- EDIT: METADATA — update the title, description, and social preview together. -->
+  <title>Sai Kiran — Developer, Designer &amp; Data Scientist</title>
+  <meta name="description" content="The portfolio of Sai Kiran, a full-stack developer, UI/UX designer and data scientist based in Ballari, India. Explore Smart Resume AI and interactive design studies.">
+  <meta name="author" content="Sai Kiran">
+  <meta name="theme-color" content="#080a13">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sai Kiran — Developer, Designer &amp; Data Scientist">
+  <meta property="og:description" content="Code, design, and data from Ballari, India. Explore selected work and interactive experiments by Sai Kiran.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23141326'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-size='66'%3E%E2%9C%A6%3C/text%3E%3Cstyle%3Etext%7Bfill:%23bdabff%7D%3C/style%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <script async src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onload="window.dispatchEvent(new Event('portfolio:three'))"></script>
+  <script async src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" onload="const plugin=document.createElement('script');plugin.src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js';plugin.onload=()=>window.dispatchEvent(new Event('portfolio:gsap'));document.head.append(plugin)"></script>
+  <style>
+/* EDIT: THEME — shared colors, typography, and surface treatments. */
+:root {
+  color-scheme: dark;
+  --bg: #090b14; --bg-deep: #070912; --panel: #101320; --panel-hi: #181b2b;
+  --text: #f5f5fc; --body: #b6b8ca; --muted: #a1a5bb; --quiet: #969bb4;
+  --accent: #b2a2ff; --aqua: #86cee9; --mint: #82e4bf; --line: #292c3e;
+  --dim-line: rgba(134,142,188,.15); --glass: rgba(10,12,22,.84);
+  --wash: rgba(88,62,167,.14); --grid: rgba(111,127,196,.1);
+  --btn: linear-gradient(112deg,#d0c5ff 0%,#ae9bf7 59%,#9fa7f8 100%);
+  --display: 'Space Grotesk','Segoe UI',Arial,sans-serif;
+  --sans: Inter,'Segoe UI',Arial,sans-serif;
+  --mono: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  --sides: clamp(22px,5.9vw,104px); --header: 76px;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f6f6fc; --bg-deep: #f1f2fa; --panel: #fff; --panel-hi: #eeeefa;
+  --text: #18192b; --body: #44485f; --muted: #50576e; --quiet: #575c79;
+  --accent: #6045ac; --aqua: #316686; --mint: #176951; --line: #c9ccdf;
+  --dim-line: rgba(72,76,117,.17); --glass: rgba(248,248,255,.90);
+  --wash: rgba(138,117,231,.16); --grid: rgba(90,77,169,.13);
+  --btn: linear-gradient(112deg,#dacdff,#b69df8 70%,#b1b4fe);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 20px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;isolation:isolate}
+::selection{background:#b9a6ff;color:#111426}
+button,input,textarea,select{font:inherit}
+a{color:inherit;text-decoration:none}
+button{color:inherit;cursor:pointer}
+button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
+button{background:transparent;border:0}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+button:disabled{cursor:default}
+svg{display:block}
+p,h1,h2,h3,figure,ol,ul{margin:0}
+[hidden]{display:none!important}
+.wrap{width:min(calc(100% - var(--sides)*2),1336px);margin-inline:auto}
+.svg-library{width:0;height:0;position:absolute;overflow:hidden}
+.icon{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:8px;z-index:1000;background:var(--text);color:var(--bg);padding:8px 16px;border-radius:4px;transform:translateY(-140%)}
+.skip:focus{transform:none}
+#main:focus{outline:0}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:14;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.73' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
+#starfield{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;transform:scaleX(0);transform-origin:left;background:linear-gradient(to right,#76dce4,#ab94ff);pointer-events:none}
+.loader{position:fixed;inset:0;z-index:100;background:var(--bg-deep);display:none;align-items:center;justify-content:center;flex-direction:column;gap:11px;pointer-events:none}
+.loader.running{display:flex;animation:loaderOut .18s ease-in .42s both}
+.load-mark{color:var(--accent);animation:logoIn .35s ease-out both}.load-mark svg{width:50px;height:40px}
+#load-number{font:11px/1 var(--mono);letter-spacing:.12em;color:var(--muted)}
+@keyframes loaderOut{0%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes logoIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.site-header{position:sticky;top:0;z-index:30;background:var(--glass);border-bottom:1px solid var(--dim-line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.header-inner{height:var(--header);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.brand{display:inline-flex;align-items:center;gap:12px;justify-self:start;width:max-content;font:700 22px/1 var(--display);letter-spacing:-.07em}
+.brand>.icon{color:var(--accent);width:35px;height:29px;filter:drop-shadow(0 0 8px #a592ff24)}
+.brand-dot{color:var(--accent)}
+.desktop-nav{display:flex;align-items:center;gap:clamp(18px,2.45vw,39px);height:100%}
+.desktop-nav a{position:relative;display:grid;place-items:center;height:100%;font-size:13px;font-weight:500;color:var(--muted);transition:color .2s}
+.desktop-nav a:hover,.desktop-nav a[aria-current],.mobile-nav a[aria-current]{color:var(--text)}
+.desktop-nav a[aria-current]::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);position:absolute;bottom:13px;box-shadow:0 0 10px #b4a1ff65}
+.nav-actions{justify-self:end;display:flex;align-items:center;gap:13px}
+.icon-button,.nav-cta{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);transition:background .2s,border-color .2s}
+.icon-button{width:37px;height:37px;border-radius:50%;color:var(--body)}
+.icon-button:hover,.nav-cta:hover{border-color:var(--quiet);background:var(--panel-hi)}
+.icon-button .icon{width:16px;height:16px}
+.nav-cta{height:37px;gap:11px;border-radius:22px;font-size:12px;font-weight:600;padding:0 17px;color:var(--text)}
+.nav-cta .icon{width:13px;height:13px}
+#theme-toggle .icon-moon,[data-theme="light"] #theme-toggle .icon-sun,.menu-toggle,.menu-toggle .icon-close{display:none}
+[data-theme="light"] #theme-toggle .icon-moon,.menu-toggle[aria-expanded="true"] .icon-close{display:block}
+.menu-toggle[aria-expanded="true"] .icon-menu{display:none}
+.mobile-nav{padding:7px var(--sides) 16px;border-top:1px solid var(--dim-line);background:var(--bg)}
+.mobile-nav a{display:block;padding:8px 0;color:var(--muted);font-weight:500}
+
+/* Hero — type on a dark field opposite the live mesh. */
+.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,transparent 2%,rgba(20,21,45,.04) 55%,transparent)}
+.hero-wash{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 75% 51%,var(--wash),transparent 60%),radial-gradient(ellipse at 13% 5%,rgba(42,54,107,.07),transparent 50%)}
+.hero-inner{position:relative;display:grid;grid-template-columns:47% 53%;align-items:center;min-height:clamp(544px,41.5vw,649px);padding-top:31px;padding-bottom:69px}
+.hero-copy{position:relative;z-index:2;padding:13px 0 4px;min-width:0}
+.location-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:24px;padding:6px 12px 6px 10px;background:color-mix(in srgb,var(--panel) 68%,transparent);font:500 10px/1.1 var(--mono);letter-spacing:.075em;text-transform:uppercase;color:var(--body)}
+.status-dot{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 8px #73e1ba60}
+.hero h1{margin:22px 0 6px;font:600 clamp(83px,8.45vw,137px)/1.02 var(--display);letter-spacing:-.082em;white-space:nowrap}
+.hero-name{display:inline-block}
+.hero-name .letter{display:inline-block}
+.hero-dot{color:var(--accent);display:inline-block}
+.role-line{display:flex;align-items:center;gap:9px;min-height:42px;margin-top:4px;font:500 clamp(24px,2.15vw,35px)/1.3 var(--display);letter-spacing:-.045em}
+#role{background:linear-gradient(110deg,#c4b2fe 5%,#a5a7fa 52%,#8ecbdf 100%);background-size:125% auto;background-clip:text;-webkit-background-clip:text;color:transparent;animation:roleTint 9s ease-in-out infinite alternate}
+[data-theme="light"] #role{background-image:linear-gradient(110deg,#6843a7,#5158a2,#2e7086)}
+.caret{width:2px;height:.82em;display:inline-block;background:var(--accent);opacity:.8;animation:blink 1.3s steps(1,end) infinite}
+@keyframes blink{0%,55%,100%{opacity:.85}70%,90%{opacity:.14}}@keyframes roleTint{to{background-position:100% center}}
+.tagline{color:var(--body);max-width:450px;margin-top:16px;font-size:clamp(15px,1.15vw,18px);line-height:1.75;letter-spacing:-.016em;text-wrap:pretty}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}
+.button{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid transparent;border-radius:8px;padding:0 21px;min-height:46px;font:600 13px/1.25 var(--sans);transition:filter .2s,box-shadow .2s,background .2s,translate .2s}
+.button .icon{width:16px;height:16px}
+.primary{color:#161523;background:var(--btn);box-shadow:inset 0 1px 0 #ffffff36,0 4px 22px #8268db18}
+.primary:hover{filter:brightness(1.06);box-shadow:0 6px 25px #a28af32e}
+.secondary{color:var(--text);background:color-mix(in srgb,var(--panel-hi) 32%,transparent);border-color:var(--line)}
+.secondary:hover{border-color:var(--quiet);background:var(--panel)}
+.ripple{position:absolute;border-radius:50%;z-index:-1;pointer-events:none;background:currentColor;width:18px;height:18px;opacity:0;transform:translate(-50%,-50%);animation:ripple .58s ease-out}
+@keyframes ripple{from{opacity:.21;scale:.1}to{opacity:0;scale:19}}
+.art-stage{position:relative;isolation:isolate;width:calc(100% + 30px);margin-left:-6px;height:clamp(395px,32.4vw,535px);align-self:center}
+.stage-glow,.stage-grid,.orbit-guide,#sculpture{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stage-glow{inset:-10%;width:120%;height:120%;background:radial-gradient(ellipse at 62% 57%,rgba(94,62,168,.13),transparent 51%),radial-gradient(ellipse at 30% 45%,rgba(45,122,174,.11),transparent 53%)}
+.stage-grid,.skill-grid-bg{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:38px 38px;mask-image:radial-gradient(ellipse at center,black,transparent 72%);opacity:.71}
+.orbit-guide{color:var(--accent);opacity:.43}
+#sculpture{z-index:1;pointer-events:auto;display:block}
+.art-stage figcaption,.art-interact{position:absolute;bottom:-12px;display:flex;align-items:center;gap:9px;font:9px/1.2 var(--mono);letter-spacing:.075em;color:var(--quiet);z-index:2;pointer-events:none}
+.art-stage figcaption{left:12%}.art-stage figcaption span{color:var(--accent)}.art-stage figcaption b{font-weight:400;color:var(--quiet);opacity:.7}.figure-line{width:26px;height:1px;background:var(--quiet);opacity:.6}
+.art-interact{right:7%;letter-spacing:.01em;text-transform:none;gap:5px}.art-interact .icon{width:10px;height:10px}
+.hero-foot{position:absolute;bottom:26px;left:0}
+.scroll-cue{display:inline-flex;align-items:center;gap:10px;color:var(--quiet);font:10px/1.3 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+.scroll-cue span{width:25px;height:25px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;transition:transform .2s}
+.scroll-cue:hover span{transform:translateY(3px)}.scroll-cue .icon{width:12px;height:12px}
+
+/* Continuous logo strip. Pause also controls all ornamental motion on the page. */
+.tech-strip{display:flex;align-items:center;position:relative;z-index:1;border-block:1px solid var(--line);background:color-mix(in srgb,var(--panel) 71%,var(--bg));height:74px}
+.marquee-window{overflow:hidden;width:100%;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 94%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marquee 66s linear infinite}
+.marquee-set{display:flex;align-items:center;justify-content:space-around;gap:clamp(26px,3.2vw,65px);min-width:100vw;padding:0 clamp(14px,1.6vw,32px)}
+.tech-word{display:flex;align-items:center;gap:10px;white-space:nowrap;font:600 21px/1 var(--display);letter-spacing:-.055em;color:var(--muted)}
+.tech-word .icon{color:var(--quiet);width:25px;height:25px}
+.tech-star{font-size:12px;color:var(--accent);opacity:.72}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.motion-button{position:absolute;right:6px;top:5px;background:var(--panel);border:1px solid var(--line);color:var(--quiet);border-radius:50%;width:23px;height:23px;display:grid;place-items:center}
+.motion-button .icon{width:10px;height:10px}.motion-button .icon-play,[data-motion="off"] .motion-button .icon-pause{display:none}[data-motion="off"] .motion-button .icon-play{display:block}
+.section{padding-block:clamp(68px,6.25vw,105px);position:relative}
+.ruled{border-block:1px solid var(--dim-line);background:color-mix(in srgb,var(--panel) 24%,transparent)}
+.section-kicker,.tiny-label,.card-kicker{display:flex;align-items:center;gap:10px;font:500 10px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.section-kicker{margin-bottom:15px}.section-kicker i{width:25px;height:2px;background:linear-gradient(90deg,var(--accent),var(--aqua));display:block}
+h2{font:600 clamp(40px,4.3vw,72px)/1.06 var(--display);letter-spacing:-.073em}
+h2>span{color:var(--accent)}
+.intro,.section-heading p,.contact-copy>p{color:var(--body);font-size:16px;line-height:1.8;letter-spacing:-.016em}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.intro{margin-top:19px;max-width:570px}
+.text-link{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font:600 13px/1.5 var(--sans);padding:0}
+.text-link .icon{width:15px;height:15px;transition:transform .2s}.text-link:hover .icon{transform:translateX(3px)}.about .text-link{margin-top:21px}
+.stat-panel{background:linear-gradient(125deg,color-mix(in srgb,var(--panel-hi) 66%,transparent),color-mix(in srgb,var(--panel) 72%,transparent));border:1px solid var(--line);border-radius:13px;display:grid;grid-template-columns:repeat(3,1fr);padding:25px 5px}
+.stat-row{min-width:0;text-align:center;padding:0 7px}.stat-row+.stat-row{border-left:1px solid var(--line)}
+.stat-icon{color:var(--accent);display:flex;justify-content:center;margin-bottom:6px}.stat-icon .icon{width:18px;height:18px}
+.stat-row strong,.stat-row span{display:block}.stat-row strong{font:500 clamp(30px,2.85vw,46px)/1.23 var(--display);letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.stat-row span{font-size:11px;color:var(--muted);line-height:1.45;margin-top:3px}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:36px}
+.section-heading p{max-width:330px;font-size:14px;line-height:1.65;padding-bottom:4px;text-wrap:pretty}
+.toolkit{display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch;gap:clamp(35px,5vw,85px)}
+.skill-space{position:relative;min-height:285px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at center,var(--wash),transparent 76%),var(--panel);border-radius:13px;border:1px solid var(--line)}
+.skill-grid-bg{position:absolute;inset:0;background-size:24px 24px;opacity:.86}
+.orbital-system{position:relative;width:min(90%,410px);aspect-ratio:400/270;perspective:650px;transform-style:preserve-3d}
+.skill-rings{position:absolute;width:100%;height:100%;inset:0;color:var(--accent);opacity:.38}
+.orb-core{position:absolute;top:50%;left:50%;translate:-50% -50%;width:56px;height:56px;display:grid;place-items:center;border-radius:17px;border:1px solid color-mix(in srgb,var(--accent) 55%,var(--line));color:var(--accent);background:var(--panel-hi);box-shadow:0 0 34px #8b73e82e}
+.orb-core .icon{width:32px;height:27px}
+.satellite{position:absolute;top:50%;left:50%;display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:6px;background:var(--panel-hi);border:1px solid var(--line);font:500 11px/1.2 var(--sans);box-shadow:0 4px 12px #06071119;white-space:nowrap}
+.satellite .icon{color:var(--accent);width:14px;height:14px}
+.satellite:nth-of-type(1){left:75%;top:22%}.satellite:nth-of-type(2){left:76%;top:68%}.satellite:nth-of-type(3){left:37%;top:76%}.satellite:nth-of-type(4){left:7%;top:44%}.satellite:nth-of-type(5){left:34%;top:12%}
+.orbital-system.ready .satellite{left:50%;top:50%}
+.skill-list{align-self:center}.skill-line{display:flex;align-items:center;gap:19px;padding:21px 0;border-bottom:1px solid var(--line)}
+.skill-line:first-child{padding-top:0}.skill-line:last-child{border:0;padding-bottom:0}
+.discipline-icon{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:11px;color:var(--accent);background:var(--panel-hi);border:1px solid var(--line)}
+.discipline-icon .icon{width:21px;height:21px}
+.skill-line h3,.timeline h3{font:600 21px/1.3 var(--display);letter-spacing:-.045em}.skill-line p{font-size:13px;color:var(--muted);margin-top:4px}.skill-line b{margin-inline:5px;color:var(--quiet);font-weight:400}
+
+/* Project artwork is original inline SVG, with a glare layer positioned by the pointer. */
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;perspective:1150px}
+.project-card{position:relative;min-width:0;border-radius:13px;border:1px solid var(--line);background:var(--panel);overflow:hidden;transition:transform .16s ease-out,border-color .2s,box-shadow .2s;transform-style:preserve-3d}
+.project-card:hover,.project-card:focus-within{border-color:color-mix(in srgb,var(--accent) 50%,var(--line));box-shadow:0 8px 30px #06060a22}
+.project-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(230px circle at var(--px,50%) var(--py,50%),#e5dfff19,transparent);transition:opacity .2s}
+.project-card:hover::after{opacity:1}
+.card-open{display:block;width:100%;height:100%;text-align:left;padding:0;border-radius:inherit}
+.card-open:focus-visible{outline-offset:-4px;outline-width:3px}.cover{display:block;position:relative;overflow:hidden;aspect-ratio:1.81}
+.cover>svg{width:100%;height:100%;transition:transform .55s cubic-bezier(.21,.6,.33,1)}.card-open:hover .cover>svg{transform:scale(1.025)}
+.cover-action{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;position:absolute;right:12px;top:12px;background:#0c1028c7;color:#fff;border:1px solid #ffffff45;backdrop-filter:blur(5px)}.cover-action .icon{width:13px;height:13px}
+.card-body{display:block;padding:23px}
+.card-kicker{font-size:9px;gap:6px;letter-spacing:.1em}.card-kicker i{width:5px;height:5px;border-radius:50%;background:currentColor}
+.project-card:first-child .card-kicker{color:var(--mint)}
+.card-body strong{display:block;font:600 clamp(23px,2.1vw,32px)/1.3 var(--display);letter-spacing:-.055em;margin:8px 0}
+.card-description{display:block;font-size:13px;line-height:1.7;color:var(--body);min-height:3.4em}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:17px}.card-tags span{font:10px/1.3 var(--mono);letter-spacing:-.025em;border:1px solid var(--line);padding:4px 8px;border-radius:16px;color:var(--muted)}
+.journey-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:9%}
+.timeline{padding:2px 0 0 18px;list-style:none}
+.timeline li{position:relative;border-left:1px solid var(--line);padding:0 0 34px 31px}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline-dot{position:absolute;top:1px;left:-6px;height:11px;width:11px;border:2px solid var(--accent);border-radius:50%;background:var(--bg);box-shadow:0 0 0 5px var(--bg)}
+.tiny-label{font-size:9px}.timeline h3{margin-top:9px;font-size:23px}
+.timeline p{color:var(--muted);font-size:14px;line-height:1.7;margin-top:6px;max-width:490px}.timeline .text-link{margin-top:9px}
+.contact-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:8%;padding:clamp(27px,4vw,69px);border-radius:17px;background:radial-gradient(ellipse at 6% 5%,var(--wash),transparent 62%),var(--panel);border:1px solid var(--line)}
+.contact-copy>p{font-size:14px;max-width:350px;margin-top:16px}
+.contact-links{display:grid;justify-items:start;gap:12px;margin-top:22px}.contact-links a{display:inline-flex;align-items:center;gap:9px;color:var(--body);font-size:13px}.contact-links a:hover{color:var(--accent)}.contact-links .icon:first-child{color:var(--accent);width:15px;height:15px}.contact-links .icon:last-child{width:11px;height:11px;color:var(--quiet)}
+.contact-form{align-self:center}.contact-form label{display:block;color:var(--body);font-size:12px;font-weight:500;min-width:0}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:13px}
+input,textarea{display:block;width:100%;margin-top:6px;border:1px solid var(--line);border-radius:6px;background:var(--bg-deep);color:var(--text);font:400 13px/1.6 var(--sans);padding:10px 12px}
+input:focus,textarea:focus{border-color:var(--accent)}input::placeholder,textarea::placeholder{color:var(--quiet);opacity:.87}textarea{resize:vertical}
+.contact-form .button{margin-top:16px;min-height:42px}.form-hint{color:var(--muted);font-size:11px;line-height:1.5;margin-top:8px}
+.form-success{padding:12px;margin-top:12px;background:var(--bg);border:1px solid var(--line);border-radius:7px;color:var(--mint);font-size:12px;animation:logoIn .25s ease-out}
+.draft-actions{display:flex;align-items:center;gap:14px;margin-top:6px}.draft-actions a,.draft-actions button{padding:0;color:var(--text);text-decoration:underline;font-size:12px}
+footer{border-top:1px solid var(--line);background:var(--bg-deep)}.footer-inner{display:flex;align-items:center;gap:26px;min-height:83px}.footer-inner .brand{font-size:18px}.footer-inner .brand .icon{width:26px;height:22px}.copyright{font-size:11px;color:var(--muted)}.footer-links{margin-left:auto;display:flex;gap:16px;align-items:center}.footer-links a{padding:5px;color:var(--body)}.footer-links a:hover{color:var(--accent)}.footer-links .icon{width:16px;height:16px}
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;z-index:45;border-radius:50%;pointer-events:none;opacity:0;will-change:transform}
+.cursor-dot{width:4px;height:4px;background:var(--accent)}.cursor-ring{width:25px;height:25px;border:1px solid color-mix(in srgb,var(--accent) 70%,transparent);transition:width .18s,height .18s,opacity .18s}.cursor-ring.over{width:39px;height:39px;background:#a492ff13}
+@media(min-width:761px) and (hover:hover) and (pointer:fine){.custom-pointer body,.custom-pointer :is(a,button){cursor:none}.custom-pointer dialog,.custom-pointer dialog button{cursor:auto}}
+@media(min-width:1580px){.hero-inner{min-height:662px}}
+@media(max-width:1000px){:root{--sides:5vw;--header:69px}.header-inner{grid-template-columns:auto 1fr auto}.desktop-nav{justify-self:center;gap:20px}.hero-inner{min-height:500px;grid-template-columns:49% 51%}.hero h1{font-size:clamp(72px,9.3vw,94px)}.art-stage{height:360px}.art-interact{display:none}.about-grid{gap:5%}.card-body{padding:18px}.form-row{grid-template-columns:1fr}.journey-grid{gap:5%}.contact-panel{gap:5%}}
+@media(max-width:760px){:root{--sides:clamp(21px,6vw,38px);--header:64px}.header-inner{display:flex;justify-content:space-between}.desktop-nav{display:none}.menu-toggle{display:inline-flex}.nav-actions{gap:8px}.brand{font-size:20px;gap:8px}.brand>.icon{width:30px;height:25px}.icon-button{width:34px;height:34px}.nav-cta{height:34px;padding:0 12px;font-size:11px;gap:6px}
+  .hero-inner{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-top:44px;padding-bottom:25px}.hero-copy{padding:0}.location-pill{font-size:9px}.hero h1{font-size:clamp(70px,13.4vw,99px);margin:17px 0 1px}.role-line{font-size:clamp(23px,4.6vw,29px);min-height:33px}.tagline{font-size:15px;line-height:1.65;margin-top:12px;max-width:440px}.hero-buttons{margin-top:21px;gap:9px}.button{min-height:43px;padding-inline:16px;font-size:12px}
+  .art-stage{width:min(100% + 18px,590px);height:auto;aspect-ratio:1.55;align-self:center;margin:16px 0 15px}.art-stage figcaption{bottom:-5px;left:5%;font-size:8px}.art-interact{display:none}.hero-foot{display:none}.tech-strip{height:59px}.tech-word{font-size:18px}.marquee-set{gap:30px}.tech-word .icon{width:21px;height:21px}.motion-button{right:4px;top:3px}.section{padding-block:54px}
+  .about-grid,.toolkit,.journey-grid,.contact-panel{grid-template-columns:1fr}.about-grid{gap:27px}.intro{margin-top:12px;font-size:15px}.stat-panel{max-width:570px;padding:17px 5px}.stat-row strong{font-size:33px}.section-heading{display:block;margin-bottom:23px}.section-heading p{margin-top:12px;max-width:460px}.toolkit{gap:26px}.skill-space{min-height:245px}.skill-line{padding-block:15px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.journey-grid{gap:31px}.contact-panel{gap:29px}.contact-copy h2 br{display:none}.form-row{grid-template-columns:1fr 1fr}.art-stage figcaption .figure-line{width:17px}.cursor-ring,.cursor-dot{display:none}}
+@media(max-width:530px){.project-grid{grid-template-columns:1fr;gap:17px}.card-description{min-height:0}.cover{aspect-ratio:1.96}.card-body{padding:19px}.card-tags{margin-top:13px}.contact-panel{padding:24px 18px}.form-row{grid-template-columns:1fr}.section-kicker{font-size:9px}.footer-inner{gap:12px;min-height:76px}.footer-links{gap:7px}.copyright{font-size:10px}.orbital-system{width:94%}.orbit-guide{opacity:.5}.contact-links a{font-size:12px}}
+@media(max-width:360px){.nav-cta{display:none}.hero-buttons .button{padding:0 12px}.tagline{font-size:14px}.stat-row span{font-size:10px}.copyright{display:none}}
+@media(pointer:coarse){.art-interact,.cursor-dot,.cursor-ring{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+[data-motion="off"]{scroll-behavior:auto}
+[data-motion="off"] *,[data-motion="off"] *::before,[data-motion="off"] *::after{animation-play-state:paused!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+[data-motion="off"] .loader,[data-motion="off"] .cursor-dot,[data-motion="off"] .cursor-ring,[data-motion="off"] .caret,[data-motion="off"] .art-interact{display:none}
+  </style>
+  <script>
+    // Theme storage is optional. Opening a saved copy works with storage disabled.
+    try { if (localStorage.getItem('sk-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+    document.documentElement.dataset.motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on';
+  </script>
+</head>
+<body>
+  <noscript><style>.contact-form,.motion-button,.menu-toggle,#theme-toggle,.art-interact{display:none!important}</style></noscript>
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-library" aria-hidden="true"><defs><symbol id="i-logo" viewBox="0 0 30 24"><path d="M17.8 3H8.2L2 9.2l7.2 7.2-3.8 3.8h9.8l5.9-5.9-7.3-7.2L17.8 3Zm4.6 0h6.2l-8.2 8.2-3.1-3.1L22.4 3Zm-1.2 13.3 5.6 5.6h-6.3L18 19.5l3.2-3.2Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.8"/><path d="M12 1.5v2m0 17v2M1.5 12h2m17 0h2M4.5 4.5 6 6m12 12 1.5 1.5m-15 0L6 18M18 6l1.5-1.5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.8A8.9 8.9 0 0 1 10.2 3.5a9 9 0 1 0 10.3 10.3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.3"/><path d="M7.5 10.4v6.3m0-9.5v.1m4.2 9.4v-6.3m0 2.5c1.4-3.9 5.1-3.3 5.1.2v3.6"/></symbol>
+<symbol id="i-cursor" viewBox="0 0 24 24"><path d="m4 3 5.8 17.7 3.2-7.1 7.2-3.2L4 3Z"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5.5-10 5.5L2 8.5 12 3Zm-9 10.3 9 5 9-5m-18 4.4 9 5 9-5"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-6"/></symbol>
+<symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5-10-5Zm4 2v5.5c3.8 3.2 8.2 3.2 12 0V10m4-2v8"/></symbol>
+<symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 10 9-5m-9 15V12L3 7"/></symbol>
+<symbol id="i-react" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.15"><ellipse cx="12" cy="12" rx="11" ry="4.25"/><ellipse cx="12" cy="12" rx="11" ry="4.25" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4.25" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="1.85" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-node" viewBox="0 0 24 24"><path d="m12 1 9.5 5.5v11L12 23l-9.5-5.5v-11L12 1Z" stroke-width="1.6"/><path d="M7.5 16V8l9 8V8" stroke-width="1.8"/></symbol>
+<symbol id="i-python" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M12 1.1c-5.5 0-5.4 2.4-5.4 2.4V6h5.6v.8H5.1S1 6.3 1 12.4c0 5 3.4 4.8 3.4 4.8h2v-3s-.1-3.3 3.3-3.3h5.9s3.2.1 3.2-3.3V3.9S19.3 1.1 12 1.1Zm-3 2a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8Z"/><path d="M12 22.9c5.5 0 5.4-2.4 5.4-2.4V18h-5.6v-.8h7.1s4.1.5 4.1-5.6c0-5-3.4-4.8-3.4-4.8h-2v3s.1 3.3-3.3 3.3H8.4s-3.2-.1-3.2 3.3v3.7s-.5 2.8 6.8 2.8Zm3-2a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8Z" transform="translate(0 .1)" opacity=".78"/></g></symbol>
+<symbol id="i-figma" viewBox="0 0 24 24"><g stroke-width="1.5"><path d="M12 1H8.3a3.7 3.7 0 0 0 0 7.4H12V1Zm0 0h3.7a3.7 3.7 0 1 1 0 7.4H12V1ZM12 8.4H8.3a3.7 3.7 0 0 0 0 7.4H12V8.4Zm0 7.4H8.3a3.7 3.7 0 1 0 3.7 3.7v-3.7Z"/><circle cx="15.7" cy="12.1" r="3.7"/></g></symbol>
+<symbol id="i-aws" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><text x=".8" y="14.7" font-family="Arial,sans-serif" font-size="12.7" font-weight="700" letter-spacing="-1">aws</text></g><path d="M2.8 17c5.7 3.4 12.9 3.6 17.7-.1m-2.6-.6 3.1-.3-.7 2.6" stroke-width="1.45"/></symbol>
+<symbol id="i-three" viewBox="0 0 24 24"><path d="m2 2 20 6-15 14L2 2Zm2.5 10L12 5m2.5 10L4.5 12 7 22m5-17 2.5 10 7.5-7" stroke-width="1.35"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="2.7"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol>
+</defs></svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="loader" aria-hidden="true"><div class="load-mark"><svg class="icon icon-logo" aria-hidden="true" focusable="false"><use href="#i-logo"></use></svg></div><span id="load-number">00%</span></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div id="progress" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Sai Kiran, home"><svg class="icon icon-logo" aria-hidden="true" focusable="false"><use href="#i-logo"></use></svg><span>Sai Kiran<span class="brand-dot">.</span></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#journey">Journey</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to light theme"><svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg><svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="#i-moon"></use></svg></button>
+        <a class="nav-cta" href="#contact">Let’s talk <svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></a>
+        <button type="button" class="icon-button menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon icon-menu" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg><svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- EDIT: PROFILE — name, location, roles, tagline and social handle. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="location-pill"><span class="status-dot" aria-hidden="true"></span>Ballari, India</div>
+          <h1 id="hero-title" aria-label="Sai Kiran"><span class="hero-name">Sai Kiran</span><span class="hero-dot" aria-hidden="true">.</span></h1>
+          <p class="role-line"><span class="sr-only">Full-Stack Developer, UI/UX Designer, and Data Scientist</span><span id="role" aria-hidden="true">Full-Stack Developer</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="tagline">I bring code, design, and data together to build digital experiences that feel effortless.</p>
+          <div class="hero-buttons">
+            <a class="button primary magnetic" href="#work">Explore my work <svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></a>
+            <a class="button secondary magnetic" href="#contact"><svg class="icon icon-mail" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg> Get in touch</a>
+          </div>
+        </div>
+        <figure class="art-stage" aria-labelledby="art-caption">
+          <div class="stage-glow" aria-hidden="true"></div><div class="stage-grid" aria-hidden="true"></div>
+          <svg class="orbit-guide" viewBox="0 0 620 440" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width=".8"><ellipse cx="309" cy="221" rx="272" ry="130" transform="rotate(-22 309 221)" stroke-dasharray="2 6"/><ellipse cx="311" cy="218" rx="241" ry="166" transform="rotate(26 311 218)" opacity=".45"/>
+            <path d="M45 111h10m-5-5v10m491 216h10m-5-5v10m-52-279h8m-4-4v8M47 320h8m-4-4v8"/></g>
+            <g fill="currentColor"><circle cx="151" cy="81" r="2"/><circle cx="558" cy="210" r="2"/><circle cx="112" cy="365" r="1.6"/></g>
+          </svg>
+          <canvas id="sculpture" aria-hidden="true"></canvas>
+          <figcaption id="art-caption"><i class="figure-line"></i><span>FIG. 01</span><b>/</b> TORUS KNOT</figcaption>
+          <span class="art-interact" aria-hidden="true"><svg class="icon icon-cursor" aria-hidden="true" focusable="false"><use href="#i-cursor"></use></svg> Pointer interactive</span>
+        </figure>
+        <div class="hero-foot"><a class="scroll-cue" href="#about"><span><svg class="icon icon-down" aria-hidden="true" focusable="false"><use href="#i-down"></use></svg></span>Scroll to explore</a></div>
+      </div>
+    </section>
+
+    <div class="tech-strip" aria-label="Technologies in my toolkit and this portfolio">
+      <div class="marquee-window"><div class="marquee-track"><div class="marquee-set"><span class="tech-word"><svg class="icon icon-react" aria-hidden="true" focusable="false"><use href="#i-react"></use></svg>React</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-node" aria-hidden="true" focusable="false"><use href="#i-node"></use></svg>Node.js</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-python" aria-hidden="true" focusable="false"><use href="#i-python"></use></svg>Python</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-figma" aria-hidden="true" focusable="false"><use href="#i-figma"></use></svg>Figma</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-aws" aria-hidden="true" focusable="false"><use href="#i-aws"></use></svg>AWS</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-three" aria-hidden="true" focusable="false"><use href="#i-three"></use></svg>Three.js</span><span class="tech-star" aria-hidden="true">✦</span></div><div class="marquee-set" aria-hidden="true"><span class="tech-word"><svg class="icon icon-react" aria-hidden="true" focusable="false"><use href="#i-react"></use></svg>React</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-node" aria-hidden="true" focusable="false"><use href="#i-node"></use></svg>Node.js</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-python" aria-hidden="true" focusable="false"><use href="#i-python"></use></svg>Python</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-figma" aria-hidden="true" focusable="false"><use href="#i-figma"></use></svg>Figma</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-aws" aria-hidden="true" focusable="false"><use href="#i-aws"></use></svg>AWS</span><span class="tech-star" aria-hidden="true">✦</span><span class="tech-word"><svg class="icon icon-three" aria-hidden="true" focusable="false"><use href="#i-three"></use></svg>Three.js</span><span class="tech-star" aria-hidden="true">✦</span></div></div></div>
+      <button type="button" class="motion-button" id="motion-toggle" aria-label="Pause motion" title="Pause motion"><svg class="icon icon-pause" aria-hidden="true" focusable="false"><use href="#i-pause"></use></svg><svg class="icon icon-play" aria-hidden="true" focusable="false"><use href="#i-play"></use></svg></button>
+    </div>
+
+    <!-- EDIT: ABOUT — short bio and counter defaults. Optional client and experience totals are in METRICS. -->
+    <section class="section about wrap" id="about" aria-labelledby="about-title">
+      <div class="section-kicker"><i></i>About me</div>
+      <div class="about-grid">
+        <div class="reveal"><h2 id="about-title">Behind the build<span>.</span></h2>
+          <p class="intro">I’m Sai Kiran, a developer and designer in Ballari with a background in computer science. I like working across the whole product, from the shape of an interface to the data that makes it useful.</p>
+          <a class="text-link" href="#journey">Explore my journey <svg class="icon icon-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
+        </div>
+        <div class="stat-panel reveal" aria-label="Portfolio in numbers">
+          <div class="stat-row"><div class="stat-icon"><svg class="icon icon-cube" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg></div><div><strong data-count="1">01</strong><span>Featured project</span></div></div>
+          <div class="stat-row" id="experience-stat"><div class="stat-icon"><svg class="icon icon-layers" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg></div><div><strong data-count="3">03</strong><span>Creative disciplines</span></div></div>
+          <div class="stat-row" id="client-stat"><div class="stat-icon"><svg class="icon icon-code" aria-hidden="true" focusable="false"><use href="#i-code"></use></svg></div><div><strong data-count="5">05</strong><span>Core tools</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT: SKILLS — toolkit descriptions and corresponding orbit labels. -->
+    <section id="skills" class="section ruled" aria-labelledby="skills-title"><div class="wrap">
+      <div class="section-kicker"><i></i>Technical skills</div>
+      <div class="section-heading reveal"><h2 id="skills-title">My toolkit<span>.</span></h2><p>What I use to move from an idea to a working product.</p></div>
+      <div class="toolkit">
+        <div class="skill-space reveal" role="img" aria-label="React, Node.js, Python, Figma and AWS orbiting the Sai Kiran monogram">
+          <div class="skill-grid-bg"></div><div class="orbital-system" aria-hidden="true">
+            <svg viewBox="0 0 400 270" class="skill-rings" fill="none"><g stroke="currentColor"><ellipse cx="200" cy="135" rx="147" ry="68" transform="rotate(-18 200 135)"/><ellipse cx="200" cy="135" rx="129" ry="93" transform="rotate(25 200 135)" stroke-dasharray="2 5"/><ellipse cx="200" cy="135" rx="94" ry="101" transform="rotate(40 200 135)" opacity=".5"/></g></svg>
+            <div class="orb-core"><svg class="icon icon-logo" aria-hidden="true" focusable="false"><use href="#i-logo"></use></svg></div>
+            <span class="satellite"><svg class="icon icon-react" aria-hidden="true" focusable="false"><use href="#i-react"></use></svg>React</span><span class="satellite"><svg class="icon icon-node" aria-hidden="true" focusable="false"><use href="#i-node"></use></svg>Node.js</span><span class="satellite"><svg class="icon icon-python" aria-hidden="true" focusable="false"><use href="#i-python"></use></svg>Python</span><span class="satellite"><svg class="icon icon-figma" aria-hidden="true" focusable="false"><use href="#i-figma"></use></svg>Figma</span><span class="satellite"><svg class="icon icon-aws" aria-hidden="true" focusable="false"><use href="#i-aws"></use></svg>AWS</span>
+          </div>
+        </div>
+        <div class="skill-list reveal">
+          <div class="skill-line"><span class="discipline-icon"><svg class="icon icon-code" aria-hidden="true" focusable="false"><use href="#i-code"></use></svg></span><div><h3>Full-stack development</h3><p>React <b>·</b> Node.js <b>·</b> AWS</p></div></div>
+          <div class="skill-line"><span class="discipline-icon"><svg class="icon icon-layers" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg></span><div><h3>Interface design</h3><p>Figma <b>·</b> UI/UX design</p></div></div>
+          <div class="skill-line"><span class="discipline-icon"><svg class="icon icon-chart" aria-hidden="true" focusable="false"><use href="#i-chart"></use></svg></span><div><h3>Data science</h3><p>Python <b>·</b> Data visualization</p></div></div>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- EDIT: PROJECTS — cards and inline artwork. Search PROJECT PREVIEWS to edit the interactive details. -->
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section-kicker"><i></i>Project archive</div>
+      <div class="section-heading reveal"><h2 id="work-title">Selected work<span>.</span></h2><p>One featured project and two interactive studies.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><button class="card-open" type="button" data-project="resume" aria-label="Explore Smart Resume AI">
+          <span class="cover"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Smart Resume AI cover with layered résumé pages and a profile analysis panel"><defs><linearGradient id="sr-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d0f4e5" stop-opacity="1"/><stop offset="49%" stop-color="#84cbb9" stop-opacity="1"/><stop offset="100%" stop-color="#398b84" stop-opacity="1"/></linearGradient><radialGradient id="sr-light" cx="20%" cy="15%" r="85%"><stop offset="0%" stop-color="#edfff0" stop-opacity="0.87"/><stop offset="100%" stop-color="#d3f4ce" stop-opacity="0"/></radialGradient><pattern id="sr-grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M 44 0 H 0 V 44" fill="none" stroke="#1b6a67" stroke-opacity="0.25" stroke-width="1"/></pattern><linearGradient id="sr-paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffff6" stop-opacity="1"/><stop offset="58%" stop-color="#f3f3e8" stop-opacity="1"/><stop offset="100%" stop-color="#d9e3d8" stop-opacity="1"/></linearGradient><linearGradient id="sr-panel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#204844" stop-opacity="1"/><stop offset="48%" stop-color="#102f32" stop-opacity="1"/><stop offset="100%" stop-color="#08252c" stop-opacity="1"/></linearGradient><radialGradient id="sr-shade" ><stop offset="0%" stop-color="#043f44" stop-opacity="0.48"/><stop offset="100%" stop-color="#043f44" stop-opacity="0"/></radialGradient><filter id="sr-drop" x="-30%" y="-30%" width="180%" height="200%"><feGaussianBlur stdDeviation="11"/></filter></defs><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#sr-bg)" /><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#sr-light)" /><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#sr-grid)" /><line x1="34" y1="36" x2="44" y2="36" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="39" y1="31" x2="39" y2="41" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="820" y1="35" x2="830" y2="35" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="825" y1="30" x2="825" y2="40" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="34" y1="443" x2="44" y2="443" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="39" y1="438" x2="39" y2="448" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="820" y1="443" x2="830" y2="443" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="825" y1="438" x2="825" y2="448" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="78" y1="125" x2="88" y2="125" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="83" y1="120" x2="83" y2="130" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="781" y1="348" x2="791" y2="348" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><line x1="786" y1="343" x2="786" y2="353" stroke="#1a716d" stroke-width="1.2" opacity="0.5" /><text x="62" y="49" fill="#316f66" font-family="Consolas,monospace" font-size="9" font-weight="700" letter-spacing="2" >DOCUMENT SYSTEM</text><text x="62" y="65" fill="#437b73" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1.5" >RES / 01</text><ellipse cx="450" cy="425" rx="340" ry="100" fill="url(#sr-shade)"/><g transform="translate(228 41) rotate(7 160 220)"><rect x="6" y="14" width="309" height="456" rx="4" fill="#235751" filter="url(#sr-drop)" opacity=".46"/><rect x="0" y="0" width="309" height="456" rx="4" fill="#d3e2d6" stroke="#c0d3ca" stroke-width="2"/><rect x="13" y="12" width="280" height="426" rx="0" fill="none" stroke="#aebfb6"/></g><g transform="translate(195 39) rotate(-2 160 220)"><rect x="1" y="9" width="321" height="459" rx="4" fill="#1e514b" filter="url(#sr-drop)" opacity=".32"/><rect x="0" y="0" width="321" height="459" rx="4" fill="#eff1e4" stroke="#c7d6c9" stroke-width="1.5"/></g><g transform="translate(154 51) rotate(-10 165 221)"><rect x="4" y="11" width="337" height="470" rx="5" fill="#295b4e" filter="url(#sr-drop)" opacity=".34"/><rect x="0" y="0" width="337" height="470" rx="4" fill="url(#sr-paper)" stroke="#fbfff4" stroke-width="2"/><rect x="21" y="23" width="28" height="28" rx="1" fill="#193c39" /><path d="M28 43V31h6l5 7v-7h3v12h-3l-7-8v8z" fill="#f5f7eb"/><text x="59" y="35" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="700" letter-spacing="1.5" >CURRICULUM VITAE</text><text x="59" y="46" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="6" font-weight="500" letter-spacing="1.2" >PROFILE RECORD</text><text x="265" y="35" fill="#617b76" font-family="Consolas,monospace" font-size="6" font-weight="500" letter-spacing="1" >FILE  /  01</text><line x1="22" y1="63" x2="315" y2="63" stroke="#193c39" stroke-width="1" opacity="1" /><text x="21" y="104" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="700" letter-spacing="-1.8" >Alex Morgan</text><text x="22" y="122" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="500" letter-spacing="0.4" >Product designer</text><line x1="22" y1="139" x2="315" y2="139" stroke="#87a29a" stroke-width="0.8" opacity="1" /><line x1="124" y1="153" x2="124" y2="427" stroke="#c1d0c7" stroke-width="0.8" opacity="1" /><text x="22" y="161" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2" >CONTACT</text><line x1="22" y1="168" x2="108" y2="168" stroke="#a7bcb3" stroke-width="0.8" opacity="1" /><text x="22" y="240" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2" >EXPERTISE</text><line x1="22" y1="247" x2="108" y2="247" stroke="#a7bcb3" stroke-width="0.8" opacity="1" /><text x="22" y="346" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2" >EDUCATION</text><line x1="22" y1="353" x2="108" y2="353" stroke="#a7bcb3" stroke-width="0.8" opacity="1" /><text x="22" y="185" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Portfolio</text><text x="22" y="201" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Email address</text><text x="22" y="217" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Professional profile</text><text x="22" y="263" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Interaction design</text><text x="22" y="279" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Design systems</text><text x="22" y="295" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Prototyping</text><text x="22" y="311" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >User research</text><text x="22" y="369" fill="#617b76" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="500" letter-spacing="0" >Design studies</text><text x="138" y="162" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.1" >PROFILE</text><text x="138" y="238" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.1" >EXPERIENCE</text><text x="138" y="339" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.1" >SELECTED WORK</text><rect x="138" y="176" width="161" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="184" width="151" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="192" width="157" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="200" width="112" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="268" width="154" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="276" width="163" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="284" width="135" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="292" width="90" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="368" width="158" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="376" width="146" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="384" width="160" height="2.5" rx="1.1" fill="#b9c8bf" /><rect x="138" y="392" width="85" height="2.5" rx="1.1" fill="#b9c8bf" /><text x="138" y="257" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="0" >Product &amp; interface design</text><text x="138" y="358" fill="#193c39" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="0" >Visual systems</text></g><g transform="translate(451 157) rotate(6 133 107)"><rect x="3" y="14" width="255" height="225" rx="13" fill="#12483e" filter="url(#sr-drop)" opacity=".65"/><rect x="0" y="0" width="255" height="225" rx="11" fill="url(#sr-panel)" stroke="#7caf9e" stroke-width="1.5"/><text x="17" y="26" fill="#a0cbb9" font-family="Consolas,monospace" font-size="8" font-weight="700" letter-spacing="1.8" >RESUME INTELLIGENCE</text><circle cx="236" cy="23" r="3.5" fill="#9ce9bf" /><line x1="17" y1="39" x2="238" y2="39" stroke="#466761" stroke-width="0.8" opacity="1" /><text x="18" y="67" fill="#eff9ed" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="650" letter-spacing="-0.8" >Profile scan</text><text x="18" y="83" fill="#92b2a8" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="1.3" >DOCUMENT ANALYSIS</text><circle cx="57" cy="142" r="31" fill="none" stroke="#35544c" stroke-width="6"/><circle cx="57" cy="142" r="31" fill="none" stroke="#b1efd0" stroke-width="6" stroke-linecap="round" stroke-dasharray="163 196" transform="rotate(-90 57 142)"/><text x="57" y="149" fill="#f2fff0" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="0" text-anchor="middle">84</text><text x="57" y="191" fill="#aec5b9" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="1.4" text-anchor="middle">MATCH</text><text x="111" y="112" fill="#e4f4e9" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" letter-spacing="0" >Structure</text><rect x="111" y="118" width="117" height="3.5" rx="2" fill="#395b53" /><rect x="111" y="118" width="92" height="3.5" rx="2" fill="#a0d7b9" /><text x="111" y="140" fill="#e4f4e9" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" letter-spacing="0" >Clarity</text><rect x="111" y="146" width="117" height="3.5" rx="2" fill="#395b53" /><rect x="111" y="146" width="101" height="3.5" rx="2" fill="#a0d7b9" /><text x="111" y="169" fill="#e4f4e9" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" letter-spacing="0" >Keywords</text><rect x="111" y="175" width="117" height="3.5" rx="2" fill="#395b53" /><rect x="111" y="175" width="83" height="3.5" rx="2" fill="#a0d7b9" /><line x1="17" y1="201" x2="238" y2="201" stroke="#476a60" stroke-width="0.8" opacity="1" /><text x="17" y="215" fill="#82a79b" font-family="Consolas,monospace" font-size="6" font-weight="500" letter-spacing="1.1" >ANALYSIS / PREVIEW</text></g></svg><span class="cover-action"><svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></span></span>
+          <span class="card-body"><span class="card-kicker"><i></i>Featured project</span><strong>Smart Resume AI</strong><span class="card-description">Exploring clearer, more actionable résumé feedback.</span><span class="card-tags"><span>Career tools</span><span>AI / UX</span></span></span>
+        </button></article>
+        <article class="project-card reveal"><button class="card-open" type="button" data-project="forma" aria-label="Explore Forma interface study">
+          <span class="cover"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Forma visual identity concept with a floating, metallic lilac folded paper sculpture"><defs><linearGradient id="fm-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1f123b" stop-opacity="1"/><stop offset="50%" stop-color="#442766" stop-opacity="1"/><stop offset="100%" stop-color="#976caf" stop-opacity="1"/></linearGradient><radialGradient id="fm-halo" cx="66%" cy="43%" r="59%"><stop offset="0%" stop-color="#cb9bf5" stop-opacity="0.72"/><stop offset="48%" stop-color="#9a6bba" stop-opacity="0.3"/><stop offset="100%" stop-color="#8b5eab" stop-opacity="0"/></radialGradient><radialGradient id="fm-shade" ><stop offset="0%" stop-color="#190b2d" stop-opacity="0.85"/><stop offset="100%" stop-color="#281637" stop-opacity="0"/></radialGradient><filter id="fm-blur" x="-60%" y="-200%" width="220%" height="500%"><feGaussianBlur stdDeviation="18"/></filter><linearGradient id="fm-face0" x1="3%" y1="100%" x2="95%" y2="6%"><stop offset="0%" stop-color="#806591" stop-opacity="1"/><stop offset="16%" stop-color="#d4bbec" stop-opacity="1"/><stop offset="37%" stop-color="#f3dfff" stop-opacity="1"/><stop offset="56%" stop-color="#c6a3e4" stop-opacity="1"/><stop offset="83%" stop-color="#a47bc9" stop-opacity="1"/><stop offset="100%" stop-color="#5d4276" stop-opacity="1"/></linearGradient><linearGradient id="fm-face1" x1="0%" y1="4%" x2="100%" y2="94%"><stop offset="0%" stop-color="#60427a" stop-opacity="1"/><stop offset="19%" stop-color="#2f2041" stop-opacity="1"/><stop offset="42%" stop-color="#67427d" stop-opacity="1"/><stop offset="72%" stop-color="#9c73ac" stop-opacity="1"/><stop offset="96%" stop-color="#c99ddd" stop-opacity="1"/><stop offset="100%" stop-color="#e0b8f1" stop-opacity="1"/></linearGradient><linearGradient id="fm-face2" x1="3%" y1="100%" x2="95%" y2="6%"><stop offset="0%" stop-color="#806591" stop-opacity="1"/><stop offset="16%" stop-color="#d4bbec" stop-opacity="1"/><stop offset="37%" stop-color="#f3dfff" stop-opacity="1"/><stop offset="56%" stop-color="#c6a3e4" stop-opacity="1"/><stop offset="83%" stop-color="#a47bc9" stop-opacity="1"/><stop offset="100%" stop-color="#5d4276" stop-opacity="1"/></linearGradient><linearGradient id="fm-face3" x1="0%" y1="4%" x2="100%" y2="94%"><stop offset="0%" stop-color="#60427a" stop-opacity="1"/><stop offset="19%" stop-color="#2f2041" stop-opacity="1"/><stop offset="42%" stop-color="#67427d" stop-opacity="1"/><stop offset="72%" stop-color="#9c73ac" stop-opacity="1"/><stop offset="96%" stop-color="#c99ddd" stop-opacity="1"/><stop offset="100%" stop-color="#e0b8f1" stop-opacity="1"/></linearGradient><linearGradient id="fm-face4" x1="3%" y1="100%" x2="95%" y2="6%"><stop offset="0%" stop-color="#806591" stop-opacity="1"/><stop offset="16%" stop-color="#d4bbec" stop-opacity="1"/><stop offset="37%" stop-color="#f3dfff" stop-opacity="1"/><stop offset="56%" stop-color="#c6a3e4" stop-opacity="1"/><stop offset="83%" stop-color="#a47bc9" stop-opacity="1"/><stop offset="100%" stop-color="#5d4276" stop-opacity="1"/></linearGradient><linearGradient id="fm-face5" x1="0%" y1="4%" x2="100%" y2="94%"><stop offset="0%" stop-color="#60427a" stop-opacity="1"/><stop offset="19%" stop-color="#2f2041" stop-opacity="1"/><stop offset="42%" stop-color="#67427d" stop-opacity="1"/><stop offset="72%" stop-color="#9c73ac" stop-opacity="1"/><stop offset="96%" stop-color="#c99ddd" stop-opacity="1"/><stop offset="100%" stop-color="#e0b8f1" stop-opacity="1"/></linearGradient><linearGradient id="fm-face6" x1="3%" y1="100%" x2="95%" y2="6%"><stop offset="0%" stop-color="#806591" stop-opacity="1"/><stop offset="16%" stop-color="#d4bbec" stop-opacity="1"/><stop offset="37%" stop-color="#f3dfff" stop-opacity="1"/><stop offset="56%" stop-color="#c6a3e4" stop-opacity="1"/><stop offset="83%" stop-color="#a47bc9" stop-opacity="1"/><stop offset="100%" stop-color="#5d4276" stop-opacity="1"/></linearGradient><linearGradient id="fm-face7" x1="0%" y1="4%" x2="100%" y2="94%"><stop offset="0%" stop-color="#60427a" stop-opacity="1"/><stop offset="19%" stop-color="#2f2041" stop-opacity="1"/><stop offset="42%" stop-color="#67427d" stop-opacity="1"/><stop offset="72%" stop-color="#9c73ac" stop-opacity="1"/><stop offset="96%" stop-color="#c99ddd" stop-opacity="1"/><stop offset="100%" stop-color="#e0b8f1" stop-opacity="1"/></linearGradient></defs><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#fm-bg)" /><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#fm-halo)" /><line x1="40" y1="42" x2="824" y2="42" stroke="#e4d0ee" stroke-width="0.8" opacity="0.42" /><line x1="40" y1="437" x2="824" y2="437" stroke="#e4d0ee" stroke-width="0.8" opacity="0.42" /><text x="42" y="66" fill="#e9daf1" font-family="Consolas,monospace" font-size="9" font-weight="500" letter-spacing="2.1" >DESIGN STUDIES</text><text x="822" y="66" fill="#e6d5ed" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1.5" text-anchor="end">SERIES  /  F—01</text><ellipse cx="497" cy="367" rx="222" ry="45" fill="url(#fm-shade)" filter="url(#fm-blur)" transform="rotate(-6 497 367)"/><g><polygon points="508.49,379.49 520.44,369.98 532.48,359.99 544.61,349.52 556.83,338.58 569.14,327.22 581.51,315.5 593.93,303.53 606.37,291.41 618.83,279.25 631.27,267.18 643.67,255.3 656.02,243.72 668.29,232.52 680.47,221.77 743.49,139.2 731.54,148.45 719.5,158.17 707.37,168.38 695.15,179.05 682.84,190.15 670.47,201.6 658.05,213.31 645.61,225.17 633.15,237.06 620.71,248.87 608.31,260.48 595.96,271.8 583.69,282.73 571.51,293.22" fill="url(#fm-face7)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="512.7,373.7 524.7,364.2 536.7,354.1 548.9,343.6 561.1,332.6 573.4,321.2 585.8,309.5 598.2,297.5 610.6,285.4 623.1,273.3 635.5,261.3 647.9,249.5 660.3,238.0 672.5,226.9 684.7,216.3" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="516.9,368.0 528.9,358.3 540.9,348.2 553.1,337.6 565.3,326.6 577.7,315.2 590.1,303.5 602.5,291.5 614.9,279.4 627.4,267.4 639.8,255.4 652.2,243.7 664.5,232.3 676.7,221.3 688.9,210.8" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="521.1,362.2 533.1,352.5 545.2,342.4 557.4,331.7 569.6,320.6 581.9,309.2 594.3,297.4 606.8,285.5 619.2,273.4 631.6,261.4 644.0,249.6 656.4,237.9 668.7,226.6 680.9,215.7 693.1,205.3" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="525.3,356.5 537.3,346.7 549.4,336.5 561.6,325.8 573.9,314.7 586.2,303.2 598.6,291.4 611.0,279.5 623.5,267.5 635.9,255.5 648.3,243.7 660.7,232.1 672.9,220.9 685.2,210.1 697.3,199.8" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="529.5,350.7 541.5,340.9 553.6,330.6 565.8,319.8 578.1,308.7 590.5,297.2 602.9,285.4 615.3,273.5 627.7,261.5 640.2,249.6 652.6,237.8 664.9,226.3 677.2,215.2 689.4,204.5 701.5,194.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="533.7,345.0 545.7,335.1 557.9,324.7 570.1,313.9 582.4,302.7 594.7,291.2 607.2,279.4 619.6,267.4 632.0,255.5 644.4,243.6 656.8,231.9 669.1,220.5 681.4,209.5 693.6,198.9 705.7,188.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="537.9,339.2 550.0,329.3 562.1,318.8 574.3,308.0 586.6,296.7 599.0,285.1 611.4,273.3 623.9,261.4 636.3,249.5 648.7,237.7 661.1,226.1 673.4,214.7 685.6,203.8 697.8,193.3 709.9,183.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="542.1,333.5 554.2,323.4 566.3,313.0 578.6,302.0 590.9,290.7 603.3,279.1 615.7,267.3 628.1,255.4 640.6,243.5 653.0,231.7 665.3,220.2 677.6,208.9 689.9,198.1 702.0,187.7 714.1,177.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="546.3,327.7 558.4,317.6 570.6,307.1 582.8,296.1 595.2,284.8 607.5,273.1 620.0,261.3 632.4,249.4 644.8,237.5 657.2,225.8 669.6,214.3 681.9,203.1 694.1,192.4 706.2,182.1 718.3,172.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="550.5,322.0 562.6,311.8 574.8,301.2 587.1,290.2 599.4,278.8 611.8,267.1 624.2,255.3 636.7,243.4 649.1,231.5 661.5,219.9 673.9,208.4 686.1,197.4 698.3,186.7 710.5,176.5 722.5,166.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="554.7,316.2 566.8,306.0 579.0,295.3 591.3,284.2 603.7,272.8 616.1,261.1 628.5,249.3 641.0,237.4 653.4,225.5 665.8,213.9 678.1,202.6 690.4,191.6 702.6,181.0 714.7,170.9 726.7,161.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="558.9,310.5 571.0,300.2 583.3,289.4 595.6,278.3 607.9,266.8 620.3,255.1 632.8,243.2 645.2,231.4 657.7,219.6 670.0,208.0 682.4,196.7 694.6,185.8 706.8,175.3 718.9,165.3 730.9,155.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="563.1,304.7 575.3,294.4 587.5,283.6 599.8,272.4 612.2,260.8 624.6,249.1 637.1,237.2 649.5,225.3 661.9,213.6 674.3,202.0 686.6,190.8 698.9,180.0 711.0,169.6 723.1,159.7 735.1,150.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="567.3,299.0 579.5,288.5 591.7,277.7 604.1,266.4 616.5,254.9 628.9,243.1 641.3,231.2 653.8,219.3 666.2,207.6 678.6,196.1 690.9,184.9 703.1,174.2 715.3,163.9 727.3,154.1 739.3,144.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="508.49,379.49 520.44,369.98 532.48,359.99 544.61,349.52 556.83,338.58 569.14,327.22 581.51,315.5 593.93,303.53 606.37,291.41 618.83,279.25 631.27,267.18 643.67,255.3 656.02,243.72 668.29,232.52 680.47,221.77" fill="none" stroke="#6c4c86" stroke-width="0.9" opacity=".86"/><polyline points="680.47,221.77 743.49,139.2" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="481.23,279.84 492.99,271.07 504.8,261.97 516.7,252.47 528.68,242.5 540.76,232.05 552.93,221.12 565.19,209.73 577.52,197.95 589.91,185.85 602.35,173.54 614.8,161.12 627.25,148.72 639.68,136.45 652.06,124.42 680.47,221.77 668.29,232.52 656.02,243.72 643.67,255.3 631.27,267.18 618.83,279.25 606.37,291.41 593.93,303.53 581.51,315.5 569.14,327.22 556.83,338.58 544.61,349.52 532.48,359.99 520.44,369.98 508.49,379.49" fill="url(#fm-face6)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="483.0,286.5 494.8,277.7 506.6,268.5 518.6,258.9 530.6,248.9 542.7,238.4 554.8,227.4 567.1,216.0 579.4,204.2 591.8,192.1 604.3,179.8 616.7,167.4 629.2,155.1 641.6,142.9 654.0,130.9" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="484.9,293.1 496.7,284.3 508.5,275.0 520.4,265.4 532.4,255.3 544.5,244.7 556.7,233.7 569.0,222.2 581.4,210.4 593.8,198.3 606.2,186.0 618.6,173.7 631.1,161.4 643.5,149.3 655.8,137.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="486.7,299.8 498.5,290.9 510.3,281.6 522.3,271.9 534.3,261.7 546.4,251.1 558.6,240.0 570.9,228.5 583.3,216.6 595.7,204.5 608.1,192.3 620.6,180.0 633.0,167.7 645.4,155.7 657.7,143.9" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="488.5,306.4 500.3,297.4 512.2,288.1 524.1,278.4 536.2,268.1 548.3,257.4 560.6,246.3 572.9,234.7 585.2,222.9 597.6,210.8 610.1,198.5 622.5,186.2 634.9,174.1 647.3,162.1 659.6,150.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="490.3,313.1 502.1,304.0 514.0,294.6 526.0,284.8 538.1,274.5 550.2,263.8 562.5,252.6 574.8,241.0 587.1,229.1 599.6,217.0 612.0,204.8 624.4,192.5 636.8,180.4 649.2,168.5 661.5,156.9" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="492.1,319.7 504.0,310.6 515.9,301.2 527.9,291.3 539.9,280.9 552.1,270.1 564.4,258.9 576.7,247.2 589.1,235.3 601.5,223.2 613.9,211.0 626.3,198.8 638.8,186.7 651.1,174.9 663.4,163.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="494.0,326.3 505.8,317.2 517.7,307.7 529.7,297.8 541.8,287.3 554.0,276.5 566.3,265.2 578.6,253.5 591.0,241.6 603.4,229.4 615.8,217.2 628.3,205.1 640.7,193.1 653.0,181.3 665.3,169.9" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="495.8,333.0 507.6,323.8 519.6,314.2 531.6,304.2 543.7,293.7 555.9,282.8 568.2,271.5 580.5,259.8 592.9,247.8 605.3,235.7 617.8,223.5 630.2,211.3 642.6,199.4 654.9,187.7 667.2,176.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="497.6,339.6 509.5,330.4 521.4,320.8 533.4,310.7 545.6,300.1 557.8,289.2 570.1,277.7 582.4,266.0 594.8,254.0 607.3,241.9 619.7,229.7 632.1,217.6 644.5,205.7 656.8,194.1 669.1,182.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="499.4,346.3 511.3,337.0 523.3,327.3 535.3,317.2 547.4,306.6 559.7,295.5 572.0,284.0 584.3,272.3 596.8,260.3 609.2,248.1 621.6,236.0 634.0,223.9 646.4,212.1 658.8,200.5 671.0,189.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="501.2,352.9 513.1,343.6 525.1,333.9 537.2,323.6 549.3,313.0 561.6,301.8 573.9,290.3 586.3,278.5 598.7,266.5 611.1,254.3 623.6,242.2 636.0,230.2 648.3,218.4 660.7,206.9 672.9,195.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="503.0,359.6 515.0,350.2 526.9,340.4 539.0,330.1 551.2,319.4 563.5,308.2 575.8,296.6 588.2,284.8 600.6,272.7 613.0,260.6 625.5,248.5 637.9,236.5 650.3,224.7 662.6,213.3 674.8,202.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="504.9,366.2 516.8,356.8 528.8,346.9 540.9,336.6 553.1,325.8 565.4,314.5 577.7,302.9 590.1,291.0 602.5,278.9 615.0,266.8 627.4,254.7 639.8,242.7 652.2,231.1 664.5,219.7 676.7,208.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="506.7,372.8 518.6,363.4 530.6,353.5 542.7,343.0 555.0,332.2 567.2,320.9 579.6,309.2 592.0,297.3 604.4,285.2 616.9,273.0 629.3,260.9 641.7,249.0 654.1,237.4 666.4,226.1 678.6,215.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="481.23,279.84 492.99,271.07 504.8,261.97 516.7,252.47 528.68,242.5 540.76,232.05 552.93,221.12 565.19,209.73 577.52,197.95 589.91,185.85 602.35,173.54 614.8,161.12 627.25,148.72 639.68,136.45 652.06,124.42" fill="none" stroke="#faf0ff" stroke-width="1.55" opacity=".86"/><polyline points="652.06,124.42 680.47,221.77" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="419.07,361.72 430.75,353.06 442.44,344.35 454.16,335.46 465.94,326.31 477.79,316.78 489.72,306.83 501.74,296.4 513.86,285.48 526.06,274.09 538.35,262.27 550.71,250.08 563.12,237.62 575.57,224.99 588.03,212.3 652.06,124.42 639.68,136.45 627.25,148.72 614.8,161.12 602.35,173.54 589.91,185.85 577.52,197.95 565.19,209.73 552.93,221.12 540.76,232.05 528.68,242.5 516.7,252.47 504.8,261.97 492.99,271.07 481.23,279.84" fill="url(#fm-face5)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="423.2,356.3 434.9,347.6 446.6,338.9 458.3,329.9 470.1,320.7 482.0,311.1 493.9,301.1 506.0,290.6 518.1,279.6 530.3,268.2 542.6,256.4 555.0,244.1 567.4,231.7 579.8,219.1 592.3,206.4" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="427.4,350.8 439.0,342.1 450.8,333.4 462.5,324.4 474.3,315.1 486.2,305.5 498.1,295.4 510.2,284.8 522.3,273.8 534.6,262.3 546.9,250.4 559.3,238.2 571.7,225.8 584.1,213.2 596.6,200.6" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="431.5,345.3 443.2,336.7 454.9,327.9 466.7,318.9 478.5,309.5 490.4,299.8 502.4,289.7 514.4,279.1 526.6,268.0 538.8,256.4 551.2,244.5 563.5,232.3 575.9,219.8 588.4,207.3 600.8,194.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="435.6,339.9 447.3,331.2 459.1,322.4 470.8,313.3 482.7,304.0 494.6,294.2 506.6,284.0 518.7,273.3 530.8,262.1 543.1,250.6 555.4,238.6 567.8,226.4 580.2,213.9 592.7,201.4 605.1,188.9" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="439.8,334.4 451.5,325.7 463.2,316.9 475.0,307.8 486.9,298.4 498.8,288.5 510.8,278.3 522.9,267.5 535.1,256.3 547.3,244.7 559.7,232.7 572.1,220.4 584.5,208.0 596.9,195.5 609.4,183.0" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="443.9,329.0 455.6,320.3 467.4,311.4 479.2,302.3 491.0,292.8 503.0,282.9 515.0,272.5 527.1,261.7 539.3,250.5 551.6,238.8 564.0,226.8 576.3,214.5 588.8,202.1 601.2,189.6 613.6,177.1" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="448.1,323.5 459.8,314.8 471.5,305.9 483.3,296.7 495.2,287.2 507.2,277.2 519.2,266.8 531.4,256.0 543.6,244.6 555.9,232.9 568.2,220.9 580.6,208.6 593.0,196.1 605.5,183.7 617.9,171.3" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="452.2,318.1 463.9,309.3 475.7,300.4 487.5,291.2 499.4,281.6 511.4,271.6 523.4,261.1 535.6,250.2 547.8,238.8 560.1,227.0 572.5,214.9 584.9,202.6 597.3,190.2 609.8,177.8 622.2,165.4" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="456.4,312.6 468.1,303.9 479.9,294.9 491.7,285.7 503.6,276.0 515.6,265.9 527.6,255.4 539.8,244.4 552.1,233.0 564.4,221.1 576.8,209.0 589.2,196.7 601.6,184.3 614.0,171.9 626.4,159.6" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="460.5,307.1 472.2,298.4 484.0,289.4 495.9,280.1 507.8,270.4 519.8,260.3 531.9,249.7 544.0,238.6 556.3,227.1 568.6,215.3 581.0,203.1 593.4,190.8 605.9,178.4 618.3,166.0 630.7,153.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="464.7,301.7 476.4,292.9 488.2,283.9 500.0,274.6 511.9,264.8 524.0,254.6 536.1,244.0 548.3,232.8 560.5,221.3 572.9,209.4 585.3,197.2 597.7,184.8 610.1,172.4 622.6,160.1 635.0,147.9" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="468.8,296.2 480.5,287.5 492.3,278.4 504.2,269.1 516.1,259.3 528.2,249.0 540.3,238.3 552.5,227.1 564.8,215.5 577.1,203.5 589.6,191.3 602.0,178.9 614.4,166.5 626.9,154.2 639.3,142.0" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="472.9,290.8 484.7,282.0 496.5,273.0 508.4,263.5 520.3,253.7 532.4,243.3 544.5,232.5 556.7,221.3 569.0,209.6 581.4,197.6 593.8,185.4 606.3,173.0 618.7,160.6 631.1,148.3 643.5,136.1" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="477.1,285.3 488.8,276.5 500.6,267.5 512.5,258.0 524.5,248.1 536.6,237.7 548.7,226.8 561.0,215.5 573.3,203.8 585.7,191.7 598.1,179.5 610.5,167.1 623.0,154.6 635.4,142.4 647.8,130.3" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="419.07,361.72 430.75,353.06 442.44,344.35 454.16,335.46 465.94,326.31 477.79,316.78 489.72,306.83 501.74,296.4 513.86,285.48 526.06,274.09 538.35,262.27 550.71,250.08 563.12,237.62 575.57,224.99 588.03,212.3" fill="none" stroke="#6c4c86" stroke-width="0.9" opacity=".86"/><polyline points="588.03,212.3 652.06,124.42" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="392.02,260.96 403.78,251.65 415.49,242.57 427.17,233.63 438.85,224.7 450.56,215.66 462.3,206.41 474.11,196.85 485.99,186.89 497.95,176.48 510.01,165.59 522.17,154.21 534.41,142.37 546.73,130.12 559.11,117.54 588.03,212.3 575.57,224.99 563.12,237.62 550.71,250.08 538.35,262.27 526.06,274.09 513.86,285.48 501.74,296.4 489.72,306.83 477.79,316.78 465.94,326.31 454.16,335.46 442.44,344.35 430.75,353.06 419.07,361.72" fill="url(#fm-face4)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="393.8,267.7 405.6,258.4 417.3,249.4 429.0,240.4 440.7,231.5 452.4,222.4 464.1,213.1 476.0,203.5 487.8,193.5 499.8,183.0 511.9,172.0 524.1,160.6 536.3,148.7 548.7,136.4 561.0,123.9" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="395.6,274.4 407.4,265.2 419.1,256.1 430.8,247.2 442.5,238.2 454.2,229.1 466.0,219.8 477.8,210.1 489.7,200.0 501.7,189.5 513.8,178.5 526.0,167.0 538.2,155.1 550.6,142.8 563.0,130.2" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="397.4,281.1 409.2,271.9 420.9,262.9 432.6,254.0 444.3,245.0 456.0,235.9 467.8,226.5 479.6,216.8 491.6,206.6 503.6,196.0 515.7,184.9 527.9,173.4 540.2,161.4 552.5,149.1 564.9,136.5" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="399.2,287.8 411.0,278.7 422.7,269.7 434.4,260.8 446.1,251.8 457.8,242.6 469.6,233.2 481.5,223.4 493.4,213.2 505.4,202.5 517.6,191.4 529.8,179.8 542.1,167.8 554.4,155.4 566.8,142.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="401.0,294.5 412.8,285.5 424.5,276.5 436.2,267.6 447.9,258.6 459.6,249.4 471.4,239.9 483.3,230.0 495.3,219.8 507.3,209.0 519.5,197.8 531.7,186.2 544.0,174.1 556.3,161.7 568.8,149.1" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="402.8,301.3 414.6,292.2 426.3,283.3 438.0,274.4 449.7,265.3 461.5,256.1 473.3,246.6 485.2,236.7 497.1,226.3 509.2,215.5 521.3,204.3 533.6,192.6 545.9,180.5 558.3,168.1 570.7,155.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="404.6,308.0 416.4,299.0 428.1,290.1 439.8,281.2 451.5,272.1 463.3,262.8 475.1,253.3 487.0,243.3 499.0,232.9 511.1,222.0 523.2,210.7 535.5,198.9 547.8,186.8 560.2,174.4 572.6,161.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="406.4,314.7 418.2,305.7 429.9,296.9 441.6,287.9 453.3,278.9 465.1,269.6 476.9,260.0 488.8,249.9 500.9,239.5 512.9,228.5 525.1,217.2 537.4,205.3 549.7,193.2 562.1,180.7 574.5,168.1" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="408.2,321.4 420.0,312.5 431.7,303.6 443.4,294.7 455.1,285.7 466.9,276.3 478.8,266.7 490.7,256.6 502.7,246.0 514.8,235.0 527.0,223.6 539.3,211.7 551.6,199.5 564.0,187.0 576.5,174.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="410.1,328.1 421.8,319.3 433.5,310.4 445.2,301.5 456.9,292.4 468.7,283.1 480.6,273.4 492.5,263.2 504.6,252.6 516.7,241.6 528.9,230.0 541.2,218.1 553.5,205.9 566.0,193.4 578.4,180.7" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="411.9,334.9 423.6,326.0 435.3,317.2 447.0,308.3 458.7,299.2 470.5,289.8 482.4,280.1 494.4,269.9 506.4,259.2 518.6,248.1 530.8,236.5 543.1,224.5 555.5,212.2 567.9,199.7 580.3,187.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="413.7,341.6 425.4,332.8 437.0,324.0 448.8,315.1 460.5,306.0 472.3,296.6 484.2,286.7 496.2,276.5 508.3,265.8 520.4,254.6 532.7,242.9 545.0,230.9 557.4,218.6 569.8,206.0 582.2,193.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="415.5,348.3 427.2,339.5 438.8,330.8 450.6,321.9 462.3,312.8 474.2,303.3 486.1,293.4 498.1,283.1 510.1,272.3 522.3,261.1 534.6,249.4 546.9,237.3 559.3,224.9 571.7,212.3 584.2,199.7" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="417.3,355.0 429.0,346.3 440.6,337.6 452.4,328.7 464.1,319.5 476.0,310.0 487.9,300.1 499.9,289.8 512.0,278.9 524.2,267.6 536.5,255.8 548.8,243.7 561.2,231.3 573.6,218.7 586.1,206.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="392.02,260.96 403.78,251.65 415.49,242.57 427.17,233.63 438.85,224.7 450.56,215.66 462.3,206.41 474.11,196.85 485.99,186.89 497.95,176.48 510.01,165.59 522.17,154.21 534.41,142.37 546.73,130.12 559.11,117.54" fill="none" stroke="#faf0ff" stroke-width="1.55" opacity=".86"/><polyline points="559.11,117.54 588.03,212.3" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="329.35,345.43 341.3,334.84 353.17,324.69 364.96,314.92 376.7,305.45 388.4,296.18 400.08,286.99 411.77,277.77 423.48,268.4 435.25,258.76 447.08,248.78 459.0,238.38 471.0,227.51 483.1,216.14 495.29,204.31 559.11,117.54 546.73,130.12 534.41,142.37 522.17,154.21 510.01,165.59 497.95,176.48 485.99,186.89 474.11,196.85 462.3,206.41 450.56,215.66 438.85,224.7 427.17,233.63 415.49,242.57 403.78,251.65 392.02,260.96" fill="url(#fm-face3)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="333.5,339.8 345.5,329.3 357.3,319.2 369.1,309.5 380.8,300.1 392.5,290.8 404.2,281.6 415.9,272.4 427.6,263.0 439.4,253.3 451.3,243.2 463.2,232.8 475.2,221.8 487.3,210.4 499.5,198.5" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="337.7,334.2 349.6,323.7 361.5,313.7 373.3,304.1 385.0,294.7 396.7,285.4 408.4,276.2 420.1,267.0 431.8,257.5 443.6,247.8 455.5,237.7 467.4,227.2 479.5,216.2 491.6,204.7 503.8,192.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="341.9,328.5 353.8,318.2 365.6,308.3 377.4,298.7 389.1,289.3 400.8,280.1 412.5,270.9 424.2,261.6 436.0,252.1 447.8,242.3 459.7,232.1 471.6,221.5 483.7,210.5 495.8,198.9 508.1,187.0" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="346.1,322.9 358.0,312.7 369.8,302.8 381.5,293.2 393.3,283.9 405.0,274.7 416.7,265.5 428.4,256.2 440.1,246.7 452.0,236.8 463.9,226.6 475.8,215.9 487.9,204.8 500.1,193.2 512.3,181.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="350.2,317.3 362.1,307.1 373.9,297.3 385.7,287.8 397.4,278.5 409.1,269.3 420.8,260.1 432.6,250.8 444.3,241.2 456.1,231.3 468.1,221.1 480.1,210.3 492.1,199.1 504.3,187.5 516.6,175.4" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="354.4,311.6 366.3,301.6 378.1,291.8 389.8,282.4 401.6,273.1 413.3,264.0 425.0,254.8 436.7,245.4 448.5,235.8 460.3,225.8 472.3,215.5 484.3,204.7 496.4,193.5 508.6,181.7 520.8,169.6" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="358.6,306.0 370.5,296.0 382.3,286.4 394.0,277.0 405.7,267.8 417.4,258.6 429.1,249.4 440.9,240.0 452.7,230.4 464.5,220.4 476.4,210.0 488.5,199.1 500.6,187.8 512.8,176.0 525.1,163.8" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="362.8,300.4 374.6,290.5 386.4,280.9 398.1,271.6 409.8,262.4 421.6,253.2 433.3,244.0 445.0,234.6 456.8,224.9 468.7,214.9 480.6,204.4 492.7,193.5 504.8,182.1 517.0,170.3 529.3,158.0" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="367.0,294.7 378.8,284.9 390.6,275.4 402.3,266.1 414.0,257.0 425.7,247.9 437.4,238.6 449.2,229.2 461.0,219.5 472.9,209.4 484.8,198.9 496.9,187.9 509.0,176.4 521.3,164.5 533.6,152.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="371.1,289.1 383.0,279.4 394.7,269.9 406.4,260.7 418.1,251.6 429.8,242.5 441.6,233.3 453.3,223.8 465.2,214.1 477.0,203.9 489.0,193.3 501.1,182.3 513.3,170.8 525.5,158.8 537.8,146.5" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="375.3,283.5 387.1,273.8 398.9,264.5 410.6,255.3 422.3,246.2 434.0,237.1 445.7,227.9 457.5,218.4 469.3,208.6 481.2,198.4 493.2,187.8 505.3,176.7 517.5,165.1 529.8,153.1 542.1,140.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="379.5,277.9 391.3,268.3 403.0,259.0 414.7,249.9 426.4,240.8 438.1,231.8 449.9,222.5 461.6,213.0 473.5,203.2 485.4,192.9 497.4,182.2 509.5,171.0 521.7,159.4 534.0,147.3 546.3,134.9" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="383.7,272.2 395.4,262.7 407.2,253.5 418.9,244.5 430.6,235.5 442.3,226.4 454.0,217.2 465.8,207.6 477.7,197.8 489.6,187.5 501.6,176.7 513.7,165.4 526.0,153.7 538.2,141.6 550.6,129.1" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="387.8,266.6 399.6,257.2 411.3,248.0 423.0,239.0 434.7,230.1 446.4,221.0 458.2,211.8 470.0,202.2 481.8,192.3 493.8,182.0 505.8,171.1 518.0,159.8 530.2,148.0 542.5,135.9 554.9,123.3" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="329.35,345.43 341.3,334.84 353.17,324.69 364.96,314.92 376.7,305.45 388.4,296.18 400.08,286.99 411.77,277.77 423.48,268.4 435.25,258.76 447.08,248.78 459.0,238.38 471.0,227.51 483.1,216.14 495.29,204.31" fill="none" stroke="#6c4c86" stroke-width="0.9" opacity=".86"/><polyline points="495.29,204.31 559.11,117.54" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="301.29,249.98 313.48,237.88 325.58,226.26 337.58,215.12 349.5,204.45 361.33,194.2 373.1,184.31 384.81,174.67 396.5,165.18 408.18,155.73 419.88,146.19 431.62,136.46 443.41,126.43 455.28,116.02 467.23,105.16 495.29,204.31 483.1,216.14 471.0,227.51 459.0,238.38 447.08,248.78 435.25,258.76 423.48,268.4 411.77,277.77 400.08,286.99 388.4,296.18 376.7,305.45 364.96,314.92 353.17,324.69 341.3,334.84 329.35,345.43" fill="url(#fm-face2)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="303.2,256.3 315.3,244.3 327.4,232.8 339.4,221.8 351.3,211.2 363.1,201.0 374.9,191.2 386.6,181.5 398.3,172.1 410.0,162.6 421.7,153.0 433.4,143.3 445.2,133.2 457.1,122.7 469.1,111.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="305.0,262.7 317.2,250.8 329.3,239.4 341.2,228.4 353.1,217.9 364.9,207.8 376.7,198.0 388.4,188.4 400.1,178.9 411.8,169.5 423.5,159.9 435.3,150.0 447.1,139.9 459.0,129.4 471.0,118.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="306.9,269.1 319.0,257.3 331.1,245.9 343.1,235.1 354.9,224.7 366.7,214.6 378.5,204.8 390.2,195.3 401.9,185.8 413.6,176.3 425.3,166.7 437.1,156.8 448.9,146.6 460.8,136.0 472.8,125.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="308.8,275.4 320.9,263.7 332.9,252.5 344.9,241.7 356.8,231.4 368.5,221.4 380.3,211.7 392.0,202.2 403.7,192.7 415.4,183.2 427.1,173.5 438.9,163.6 450.8,153.4 462.7,142.7 474.7,131.6" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="310.6,281.8 322.8,270.2 334.8,259.1 346.7,248.4 358.6,238.1 370.4,228.2 382.1,218.5 393.8,209.0 405.5,199.6 417.2,190.1 428.9,180.4 440.7,170.4 452.6,160.1 464.6,149.4 476.6,138.2" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="312.5,288.2 324.6,276.7 336.6,265.6 348.5,255.0 360.4,244.8 372.2,235.0 383.9,225.4 395.6,215.9 407.3,206.5 419.0,196.9 430.8,187.2 442.6,177.2 454.4,166.9 466.4,156.1 478.5,144.8" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="314.4,294.5 326.5,283.1 338.5,272.2 350.4,261.7 362.2,251.6 374.0,241.8 385.7,232.2 397.4,222.8 409.1,213.3 420.8,203.8 432.6,194.1 444.4,184.0 456.3,173.6 468.3,162.7 480.3,151.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="316.3,300.9 328.3,289.6 340.3,278.8 352.2,268.3 364.0,258.3 375.8,248.6 387.5,239.1 399.2,229.7 410.9,220.2 422.6,210.7 434.4,200.9 446.2,190.8 458.1,180.3 470.1,169.4 482.2,158.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="318.1,307.2 330.2,296.1 342.1,285.3 354.0,275.0 365.8,265.0 377.6,255.4 389.3,245.9 401.0,236.5 412.7,227.1 424.4,217.5 436.2,207.7 448.0,197.6 460.0,187.1 472.0,176.1 484.1,164.7" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="320.0,313.6 332.0,302.5 344.0,291.9 355.8,281.7 367.6,271.8 379.4,262.2 391.1,252.8 402.8,243.4 414.5,234.0 426.2,224.4 438.0,214.6 449.9,204.4 461.8,193.8 473.8,182.8 485.9,171.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="321.9,320.0 333.9,309.0 345.8,298.4 357.7,288.3 369.4,278.5 381.2,269.0 392.9,259.6 404.6,250.3 416.3,240.9 428.0,231.3 439.8,221.4 451.7,211.2 463.6,200.6 475.7,189.4 487.8,177.9" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="323.7,326.3 335.7,315.4 347.7,305.0 359.5,295.0 371.3,285.2 383.0,275.8 394.7,266.5 406.4,257.1 418.1,247.8 429.8,238.2 441.6,228.3 453.5,218.0 465.5,207.3 477.5,196.1 489.7,184.5" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="325.6,332.7 337.6,321.9 349.5,311.6 361.3,301.6 373.1,292.0 384.8,282.6 396.5,273.3 408.2,264.0 419.9,254.6 431.6,245.0 443.5,235.1 455.3,224.8 467.3,214.0 479.4,202.8 491.5,191.1" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="327.5,339.1 339.4,328.4 351.3,318.1 363.1,308.3 374.9,298.7 386.6,289.4 398.3,280.1 410.0,270.9 421.7,261.5 433.4,251.9 445.3,241.9 457.2,231.6 469.2,220.8 481.2,209.5 493.4,197.7" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="301.29,249.98 313.48,237.88 325.58,226.26 337.58,215.12 349.5,204.45 361.33,194.2 373.1,184.31 384.81,174.67 396.5,165.18 408.18,155.73 419.88,146.19 431.62,136.46 443.41,126.43 455.28,116.02 467.23,105.16" fill="none" stroke="#faf0ff" stroke-width="1.55" opacity=".86"/><polyline points="467.23,105.16 495.29,204.31" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="237.47,340.45 249.85,327.08 262.17,314.04 274.41,301.4 286.57,289.23 298.63,277.54 310.59,266.34 322.47,255.59 334.28,245.23 346.02,235.19 357.73,225.36 369.41,215.64 381.09,205.9 392.8,196.04 404.56,185.93 467.23,105.16 455.28,116.02 443.41,126.43 431.62,136.46 419.88,146.19 408.18,155.73 396.5,165.18 384.81,174.67 373.1,184.31 361.33,194.2 349.5,204.45 337.58,215.12 325.58,226.26 313.48,237.88 301.29,249.98" fill="url(#fm-face1)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="241.7,334.4 254.1,321.1 266.4,308.2 278.6,295.6 290.8,283.6 302.8,272.0 314.8,260.9 326.6,250.2 338.4,239.9 350.2,229.9 361.9,220.1 373.6,210.4 385.2,200.6 397.0,190.7 408.7,180.5" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="246.0,328.4 258.3,315.2 270.6,302.3 282.8,289.9 295.0,277.9 307.0,266.4 318.9,255.4 330.8,244.8 342.6,234.6 354.3,224.6 366.0,214.8 377.7,205.1 389.4,195.3 401.1,185.4 412.9,175.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="250.2,322.4 262.6,309.2 274.9,296.5 287.0,284.1 299.2,272.3 311.2,260.9 323.1,249.9 334.9,239.4 346.7,229.2 358.5,219.3 370.2,209.5 381.9,199.8 393.6,190.0 405.3,180.0 417.1,169.8" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="254.5,316.3 266.8,303.3 279.1,290.6 291.3,278.4 303.4,266.6 315.4,255.3 327.3,244.5 339.1,234.0 350.9,223.9 362.6,214.0 374.3,204.2 386.0,194.5 397.7,184.7 409.5,174.7 421.3,164.4" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="258.7,310.3 271.1,297.3 283.3,284.8 295.5,272.6 307.5,261.0 319.5,249.8 331.4,239.0 343.2,228.6 355.0,218.5 366.7,208.7 378.4,199.0 390.1,189.2 401.9,179.4 413.6,169.4 425.5,159.0" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="263.0,304.3 275.3,291.4 287.5,278.9 299.7,266.9 311.7,255.3 323.7,244.2 335.6,233.5 347.4,223.2 359.2,213.2 370.9,203.4 382.6,193.7 394.3,184.0 406.0,174.1 417.8,164.0 429.6,153.6" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="267.3,298.2 279.5,285.5 291.8,273.1 303.9,261.1 315.9,249.7 327.9,238.6 339.8,228.1 351.6,217.8 363.3,207.9 375.0,198.1 386.7,188.4 398.4,178.7 410.2,168.8 422.0,158.7 433.8,148.2" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="271.5,292.2 283.8,279.5 296.0,267.2 308.1,255.4 320.1,244.0 332.1,233.1 343.9,222.6 355.7,212.4 367.5,202.5 379.2,192.8 390.9,183.1 402.6,173.4 414.3,163.5 426.1,153.4 438.0,142.9" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="275.8,286.2 288.0,273.6 300.2,261.4 312.3,249.6 324.3,238.4 336.2,227.5 348.1,217.1 359.9,207.0 371.6,197.2 383.3,187.5 395.0,177.9 406.7,168.1 418.5,158.2 430.3,148.0 442.2,137.5" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="280.0,280.1 292.3,267.6 304.4,255.5 316.5,243.9 328.5,232.7 340.4,222.0 352.3,211.7 364.0,201.6 375.8,191.9 387.5,182.2 399.2,172.6 410.9,162.9 422.6,152.9 434.5,142.7 446.3,132.1" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="284.3,274.1 296.5,261.7 308.7,249.7 320.7,238.1 332.7,227.1 344.6,216.4 356.4,206.2 368.2,196.2 379.9,186.5 391.6,176.9 403.3,167.3 415.0,157.6 426.8,147.6 438.6,137.4 450.5,126.7" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="288.5,268.1 300.8,255.7 312.9,243.8 324.9,232.4 336.9,221.4 348.8,210.9 360.6,200.7 372.3,190.9 384.1,181.2 395.7,171.6 407.4,162.0 419.2,152.3 430.9,142.3 442.8,132.0 454.7,121.3" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="292.8,262.0 305.0,249.8 317.1,238.0 329.2,226.6 341.1,215.8 353.0,205.3 364.8,195.2 376.5,185.5 388.2,175.9 399.9,166.3 411.6,156.7 423.3,147.0 435.1,137.0 446.9,126.7 458.9,115.9" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="297.0,256.0 309.2,243.8 321.4,232.1 333.4,220.9 345.3,210.1 357.1,199.8 368.9,189.8 380.7,180.1 392.4,170.5 404.0,161.0 415.7,151.5 427.5,141.7 439.3,131.7 451.1,121.4 463.1,110.5" stroke="#fcefff" opacity="0.075" stroke-width=".6" fill="none"/><polyline points="237.47,340.45 249.85,327.08 262.17,314.04 274.41,301.4 286.57,289.23 298.63,277.54 310.59,266.34 322.47,255.59 334.28,245.23 346.02,235.19 357.73,225.36 369.41,215.64 381.09,205.9 392.8,196.04 404.56,185.93" fill="none" stroke="#6c4c86" stroke-width="0.9" opacity=".86"/><polyline points="404.56,185.93 467.23,105.16" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polygon points="208.55,249.39 221.01,235.38 233.46,221.43 245.87,207.64 258.23,194.14 270.52,180.99 282.72,168.28 294.84,156.04 306.86,144.29 318.79,133.01 330.64,122.17 342.42,111.69 354.14,101.48 365.83,91.45 377.51,81.47 404.56,185.93 392.8,196.04 381.09,205.9 369.41,215.64 357.73,225.36 346.02,235.19 334.28,245.23 322.47,255.59 310.59,266.34 298.63,277.54 286.57,289.23 274.41,301.4 262.17,314.04 249.85,327.08 237.47,340.45" fill="url(#fm-face0)" stroke="#9b7ead" stroke-width=".45" stroke-linejoin="round"/><polyline points="210.5,255.5 222.9,241.5 235.4,227.6 247.8,213.9 260.1,200.5 272.4,187.4 284.6,174.8 296.7,162.7 308.7,151.0 320.6,139.8 332.4,129.0 344.2,118.6 355.9,108.4 367.6,98.4 379.3,88.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="212.4,261.5 224.9,247.6 237.3,233.8 249.7,220.1 262.0,206.8 274.3,193.9 286.4,181.4 298.5,169.3 310.5,157.7 322.4,146.6 334.3,135.9 346.0,125.5 357.7,115.4 369.4,105.4 381.1,95.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="214.3,267.6 226.8,253.7 239.2,240.0 251.6,226.4 263.9,213.2 276.1,200.3 288.3,187.9 300.4,175.9 312.3,164.5 324.2,153.4 336.1,142.8 347.8,132.5 359.5,122.4 371.2,112.4 382.9,102.4" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="216.3,273.7 228.7,259.8 241.1,246.1 253.5,232.6 265.8,219.5 278.0,206.7 290.2,194.4 302.2,182.6 314.2,171.2 326.1,160.3 337.9,149.7 349.6,139.4 361.3,129.3 373.0,119.3 384.7,109.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="218.2,279.7 230.6,265.9 243.0,252.3 255.4,238.9 267.7,225.8 279.9,213.2 292.0,201.0 304.1,189.2 316.0,177.9 327.9,167.1 339.7,156.6 351.4,146.3 363.1,136.3 374.8,126.3 386.5,116.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="220.1,285.8 232.5,272.1 244.9,258.5 257.3,245.1 269.6,232.2 281.8,219.6 293.9,207.5 305.9,195.9 317.8,184.7 329.7,173.9 341.5,163.4 353.2,153.3 364.9,143.2 376.6,133.3 388.3,123.3" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="222.0,291.9 234.5,278.2 246.9,264.6 259.2,251.4 271.5,238.5 283.6,226.0 295.7,214.0 307.7,202.5 319.7,191.4 331.5,180.7 343.3,170.3 355.0,160.2 366.7,150.2 378.4,140.3 390.1,130.2" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="224.0,298.0 236.4,284.3 248.8,270.8 261.1,257.6 273.3,244.9 285.5,232.5 297.6,220.6 309.6,209.1 321.5,198.1 333.3,187.5 345.1,177.2 356.8,167.1 368.5,157.2 380.2,147.2 391.9,137.2" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="225.9,304.0 238.3,290.4 250.7,277.0 263.0,263.9 275.2,251.2 287.4,238.9 299.4,227.1 311.4,215.8 323.3,204.9 335.1,194.3 346.9,184.1 358.6,174.1 370.3,164.1 382.0,154.2 393.7,144.1" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="227.8,310.1 240.2,296.5 252.6,283.2 264.9,270.1 277.1,257.5 289.3,245.4 301.3,233.7 313.3,222.4 325.1,211.6 336.9,201.1 348.7,191.0 360.4,181.0 372.1,171.1 383.8,161.2 395.5,151.1" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="229.8,316.2 242.2,302.6 254.5,289.3 266.8,276.4 279.0,263.9 291.1,251.8 303.2,240.2 315.1,229.0 327.0,218.3 338.8,207.9 350.5,197.8 362.2,187.9 373.9,178.1 385.6,168.1 397.3,158.1" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="231.7,322.2 244.1,308.7 256.4,295.5 268.7,282.6 280.9,270.2 293.0,258.2 305.0,246.7 316.9,235.7 328.8,225.0 340.6,214.8 352.3,204.7 364.0,194.8 375.7,185.0 387.4,175.1 399.1,165.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="233.6,328.3 246.0,314.9 258.3,301.7 270.6,288.9 282.8,276.6 294.9,264.7 306.9,253.3 318.8,242.3 330.6,231.8 342.4,221.6 354.1,211.6 365.8,201.8 377.5,192.0 389.2,182.1 401.0,172.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="235.5,334.4 247.9,321.0 260.3,307.9 272.5,295.1 284.7,282.9 296.8,271.1 308.7,259.8 320.6,249.0 332.5,238.5 344.2,228.4 355.9,218.5 367.6,208.7 379.3,198.9 391.0,189.1 402.8,179.0" stroke="#fcefff" opacity="0.12" stroke-width=".6" fill="none"/><polyline points="208.55,249.39 221.01,235.38 233.46,221.43 245.87,207.64 258.23,194.14 270.52,180.99 282.72,168.28 294.84,156.04 306.86,144.29 318.79,133.01 330.64,122.17 342.42,111.69 354.14,101.48 365.83,91.45 377.51,81.47" fill="none" stroke="#faf0ff" stroke-width="1.55" opacity=".86"/><polyline points="377.51,81.47 404.56,185.93" fill="none" stroke="#f5d8ff" stroke-width="1.2" opacity=".75"/><polyline points="208.55,249.39 237.47,340.45 301.29,249.98 329.35,345.43 392.02,260.96 419.07,361.72 481.23,279.84 508.49,379.49 571.51,293.22" stroke="#caa4dd" stroke-width="3" fill="none" stroke-linejoin="bevel"/><polyline points="208.55,248.08999999999997 237.47,339.15 301.29,248.67999999999998 329.35,344.13 392.02,259.65999999999997 419.07,360.42 481.23,278.53999999999996 508.49,378.19 571.51,291.92" stroke="#ffe7ff" stroke-width=".9" fill="none" stroke-linejoin="bevel"/></g><text x="41" y="412" fill="#fbf0fc" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="600" letter-spacing="-5.3" >Forma.</text><text x="824" y="408" fill="#ecdeef" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1.9" text-anchor="end">FORM &amp; SURFACE</text><text x="824" y="423" fill="#e0cde4" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="1.2" text-anchor="end">IDENTITY EXPLORATION</text></svg><span class="cover-action"><svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></span></span>
+          <span class="card-body"><span class="card-kicker"><i></i>Interface study</span><strong>Forma</strong><span class="card-description">A small design system for exploring color and density.</span><span class="card-tags"><span>UI/UX</span><span>Design systems</span></span></span>
+        </button></article>
+        <article class="project-card reveal"><button class="card-open" type="button" data-project="signal" aria-label="Explore Signal data study">
+          <span class="cover"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Signal data dashboard concept with a luminous cyan frequency graph"><defs><linearGradient id="sg-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#071a3b" stop-opacity="1"/><stop offset="50%" stop-color="#123969" stop-opacity="1"/><stop offset="100%" stop-color="#296399" stop-opacity="1"/></linearGradient><radialGradient id="sg-halo" cx="80%" cy="28%" r="78%"><stop offset="0%" stop-color="#57adfb" stop-opacity="0.65"/><stop offset="55%" stop-color="#2676b5" stop-opacity="0.26"/><stop offset="100%" stop-color="#0e3979" stop-opacity="0"/></radialGradient><pattern id="sg-grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M 42 0 H 0 V 42" fill="none" stroke="#89bcff" stroke-opacity="0.27" stroke-width="1"/></pattern><linearGradient id="sg-panel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#142743" stop-opacity="1"/><stop offset="50%" stop-color="#0b1e37" stop-opacity="1"/><stop offset="100%" stop-color="#112f4f" stop-opacity="1"/></linearGradient><linearGradient id="sg-area" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#32dcff" stop-opacity="0.58"/><stop offset="45%" stop-color="#239ffe" stop-opacity="0.24"/><stop offset="100%" stop-color="#2373c3" stop-opacity="0"/></linearGradient><filter id="sg-glow" x="-45%" y="-60%" width="190%" height="230%"><feGaussianBlur stdDeviation="3.4"/></filter><filter id="sg-shadow" x="-35%" y="-35%" width="180%" height="200%"><feGaussianBlur stdDeviation="12"/></filter></defs><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#sg-bg)" /><rect x="0" y="0" width="864" height="480" rx="0" fill="url(#sg-halo)" /><g transform="matrix(1 -.15 .42 1 -160 40)"><rect x="0" y="0" width="1260" height="670" rx="0" fill="url(#sg-grid)" /></g><line x1="34" y1="39" x2="44" y2="39" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="39" y1="34" x2="39" y2="44" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="820" y1="39" x2="830" y2="39" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="825" y1="34" x2="825" y2="44" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="34" y1="442" x2="44" y2="442" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="39" y1="437" x2="39" y2="447" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="820" y1="442" x2="830" y2="442" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><line x1="825" y1="437" x2="825" y2="447" stroke="#bfdbff" stroke-width="1.2" opacity="0.65" /><text x="58" y="55" fill="#b8d8f2" font-family="Consolas,monospace" font-size="9" font-weight="500" letter-spacing="1.8" >SIGNAL INSTRUMENTS</text><g transform="translate(156 88) matrix(.985 -.12 .15 1 0 0)"><rect x="11" y="32" width="550" height="307" rx="12" fill="#05182d" filter="url(#sg-shadow)" opacity=".87"/><rect x="24" y="30" width="550" height="305" rx="12" fill="#183c60" stroke="#427bac" stroke-width="1.2"/><rect x="12" y="15" width="550" height="305" rx="12" fill="#152e50" stroke="#6792bb" stroke-width=".9"/><rect x="0" y="0" width="550" height="305" rx="12" fill="url(#sg-panel)" stroke="#85b3d5" stroke-width="1.5"/><g transform="translate(22 18)" fill="#62dfff"><rect x="0" y="8" width="3" height="5"/><rect x="5" y="3" width="3" height="10"/><rect x="10" width="3" height="13"/><rect x="15" y="5" width="3" height="8"/></g><text x="50" y="31" fill="#e1f6fd" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2.0" >SIGNAL</text><circle cx="455" cy="24" r="3" fill="#65dfff" /><text x="465" y="28" fill="#a6c3dc" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1" >LIVE FEED</text><line x1="22" y1="44" x2="528" y2="44" stroke="#41627a" stroke-width="0.65" opacity="1" /><text x="23" y="70" fill="#8faec9" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1.3" >AMPLITUDE</text><text x="21" y="112" fill="#e6f8ff" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="500" letter-spacing="-3" >72.6</text><text x="118" y="111" fill="#b7d9ed" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="500" letter-spacing="0" >Hz</text><line x1="293" y1="59" x2="293" y2="111" stroke="#3e5b71" stroke-width="0.75" opacity="1" /><text x="312" y="70" fill="#92b0c7" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1.3" >CHANNEL</text><text x="312" y="99" fill="#d5edfc" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="500" letter-spacing="0" >01 / Spectrum</text><path d="M467 96l8-8 9 4 7-19 7 10 8-5 8-9" fill="none" stroke="#6bd8ff" stroke-width="2.4"/><line x1="24" y1="131" x2="525" y2="131" stroke="#8ab1cd" stroke-width="0.7" opacity="0.33" stroke-dasharray="3 4"/><line x1="24" y1="160" x2="525" y2="160" stroke="#8ab1cd" stroke-width="0.7" opacity="0.33" stroke-dasharray="3 4"/><line x1="24" y1="189" x2="525" y2="189" stroke="#8ab1cd" stroke-width="0.7" opacity="0.33" stroke-dasharray="3 4"/><line x1="24" y1="218" x2="525" y2="218" stroke="#8ab1cd" stroke-width="0.7" opacity="0.33" stroke-dasharray="3 4"/><line x1="24" y1="245" x2="525" y2="245" stroke="#8ab1cd" stroke-width="0.7" opacity="0.33" stroke-dasharray="3 4"/><line x1="25" y1="131" x2="25" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="87" y1="131" x2="87" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="149" y1="131" x2="149" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="211" y1="131" x2="211" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="273" y1="131" x2="273" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="335" y1="131" x2="335" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="397" y1="131" x2="397" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="459" y1="131" x2="459" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><line x1="521" y1="131" x2="521" y2="245" stroke="#80aac5" stroke-width="0.7" opacity="0.19" /><path d="M25,229 43,219 57,223 74,212 89,215 106,198 122,208 136,203 150,213 167,195 181,199 199,178 209,187 221,183 231,199 246,187 261,192 273,168 288,179 301,166 316,176 332,150 347,153 361,134 374,148 389,145 401,160 416,146 434,150 448,137 461,143 477,128 487,137 501,123 517,130 L517 246 H25 Z" fill="url(#sg-area)"/><path d="M25,229 43,219 57,223 74,212 89,215 106,198 122,208 136,203 150,213 167,195 181,199 199,178 209,187 221,183 231,199 246,187 261,192 273,168 288,179 301,166 316,176 332,150 347,153 361,134 374,148 389,145 401,160 416,146 434,150 448,137 461,143 477,128 487,137 501,123 517,130" fill="none" stroke="#34c8ff" stroke-width="5" opacity=".67" filter="url(#sg-glow)"/><path d="M25,229 43,219 57,223 74,212 89,215 106,198 122,208 136,203 150,213 167,195 181,199 199,178 209,187 221,183 231,199 246,187 261,192 273,168 288,179 301,166 316,176 332,150 347,153 361,134 374,148 389,145 401,160 416,146 434,150 448,137 461,143 477,128 487,137 501,123 517,130" fill="none" stroke="#75e9ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><line x1="361" y1="120" x2="361" y2="246" stroke="#a5ebff" stroke-width="0.85" opacity="0.78" stroke-dasharray="3 3"/><circle cx="361" cy="134" r="4.2" fill="#e6ffff" stroke="#4ad6ff" stroke-width="2"/><text x="24" y="260" fill="#91adc5" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="0.3" >08:00</text><text x="147" y="260" fill="#91adc5" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="0.3" >09:00</text><text x="271" y="260" fill="#91adc5" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="0.3" >10:00</text><text x="394" y="260" fill="#91adc5" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="0.3" >11:00</text><text x="495" y="260" fill="#91adc5" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="0.3" >12:00</text><line x1="23" y1="270" x2="526" y2="270" stroke="#36526c" stroke-width="0.9" opacity="1" /><circle cx="28" cy="287" r="2.5" fill="#74e5fc" /><text x="38" y="290" fill="#b4d1e2" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="500" letter-spacing="0" >Primary channel</text><text x="508" y="290" fill="#89a9bf" font-family="Consolas,monospace" font-size="7" font-weight="500" letter-spacing="1" text-anchor="end">SAMPLE  /  128</text></g><rect x="58.0" y="422.5" width="1.3" height="3.0" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="61.3" y="420.790864710896" width="1.3" height="6.418270578207954" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="64.6" y="421.5290357180913" width="1.3" height="4.94192856381747" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="67.9" y="419.91380133148766" width="1.3" height="8.172397337024636" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="71.2" y="415.70010486360974" width="1.3" height="16.599790272780503" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="74.5" y="413.9864095061392" width="1.3" height="20.027180987721643" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="77.8" y="416.53474309306046" width="1.3" height="14.930513813879136" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="81.1" y="422.2875920043374" width="1.3" height="3.4248159913252527" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="84.4" y="416.99510231577125" width="1.3" height="14.00979536845753" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="87.7" y="414.48918435965146" width="1.3" height="19.021631280697065" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="91.0" y="416.1153229853196" width="1.3" height="15.769354029360775" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="94.3" y="420.0257097063471" width="1.3" height="7.948580587305802" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="97.6" y="421.8769765119348" width="1.3" height="4.246046976130429" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="100.9" y="421.5635868473564" width="1.3" height="4.87282630528718" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="104.19999999999999" y="421.5458808307664" width="1.3" height="4.908238338467241" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="107.5" y="419.9871906267637" width="1.3" height="8.025618746472583" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="110.8" y="421.11840356659775" width="1.3" height="5.763192866804458" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="114.1" y="419.89270675534533" width="1.3" height="8.214586489309387" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="117.4" y="415.3902287964758" width="1.3" height="17.219542407048344" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="120.69999999999999" y="413.57978465774704" width="1.3" height="20.840430684505943" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="124.0" y="416.13486387980913" width="1.3" height="15.730272240381783" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="127.3" y="421.8696544000729" width="1.3" height="4.260691199854274" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="130.6" y="417.5032489981736" width="1.3" height="12.993502003652793" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="133.89999999999998" y="415.07858782506145" width="1.3" height="17.842824349877112" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="137.2" y="416.63144287960796" width="1.3" height="14.737114240784027" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="140.5" y="420.2303416286352" width="1.3" height="7.539316742729631" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="143.8" y="422.1539040771122" width="1.3" height="3.6921918457755964" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="147.1" y="422.29210092945283" width="1.3" height="3.4157981410943794" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="150.39999999999998" y="420.60714068012146" width="1.3" height="6.785718639757059" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="153.7" y="419.1666843507352" width="1.3" height="9.666631298529666" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="157.0" y="420.6549866427353" width="1.3" height="6.690026714529402" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="160.3" y="419.95848441805043" width="1.3" height="8.083031163899136" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="163.6" y="415.18802925667694" width="1.3" height="17.623941486646128" rx="0.3" fill="#98dcf9" opacity=".78"/><rect x="166.89999999999998" y="413.27706156674805" width="1.3" height="21.44587686650392" rx="0.3" fill="#98dcf9" opacity=".78"/><text x="806" y="431" fill="#aecde7" font-family="Consolas,monospace" font-size="8" font-weight="500" letter-spacing="1.2" text-anchor="end">SPECTRAL VIEW / 01</text></svg><span class="cover-action"><svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></span></span>
+          <span class="card-body"><span class="card-kicker"><i></i>Data study</span><strong>Signal</strong><span class="card-description">An interactive look at how trends change over time.</span><span class="card-tags"><span>Analytics</span><span>Visualization</span></span></span>
+        </button></article>
+      </div>
+    </section>
+
+    <!-- EDIT: JOURNEY — add your institution, dates and further timeline entries here. -->
+    <section class="section ruled" id="journey" aria-labelledby="journey-title"><div class="wrap journey-grid">
+      <div><div class="section-kicker"><i></i>Experience &amp; education</div><h2 class="reveal" id="journey-title">My journey<span>.</span></h2></div>
+      <ol class="timeline reveal">
+        <li><span class="timeline-dot"></span><span class="tiny-label">Education</span><h3>B.Tech in Computer Science &amp; Engineering</h3><p>My foundation in programming, algorithms, and building software.</p></li>
+        <li><span class="timeline-dot"></span><span class="tiny-label">Independent work</span><h3>Smart Resume AI</h3><p>Exploring the intersection of software, interface design, and résumé feedback.</p><button class="text-link" type="button" data-project="resume">View project <svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></button></li>
+      </ol>
+    </div></section>
+
+    <!-- EDIT: CONTACT — e-mail, LinkedIn URL and matching footer links. -->
+    <section class="section wrap contact" id="contact" aria-labelledby="contact-title"><div class="contact-panel">
+      <div class="contact-copy"><div class="section-kicker"><i></i>Contact</div>
+        <h2 id="contact-title">Let’s build <br>something<span>.</span></h2><p>Have a project in mind or an idea to explore? I’d love to hear from you.</p>
+        <div class="contact-links"><a id="contact-email" href="mailto:KIRAN81232@GMAIL.COM"><svg class="icon icon-mail" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg> kiran81232@gmail.com <svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></a><a href="https://www.linkedin.com/in/6keran/" target="_blank" rel="noopener noreferrer"><svg class="icon icon-linkedin" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg> LinkedIn <svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></a></div>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <div class="form-row"><label for="sender">Your name<input id="sender" name="sender" autocomplete="name" required maxlength="80" placeholder="Alex Taylor"></label><label for="reply">Email address<input id="reply" name="reply" type="email" autocomplete="email" required maxlength="200" placeholder="alex@example.com"></label></div>
+        <label for="message">Message<textarea id="message" name="message" required rows="4" maxlength="1800" placeholder="Tell me about your idea…"></textarea></label>
+        <button class="button primary" type="submit">Create email draft <svg class="icon icon-up-right" aria-hidden="true" focusable="false"><use href="#i-up-right"></use></svg></button>
+        <p class="form-hint">Opens your email app so you can review and send.</p>
+        <div id="form-success" class="form-success" hidden><div role="status" id="draft-status"></div><div class="draft-actions"><a id="draft-again" href="mailto:KIRAN81232@GMAIL.COM">Open email app</a><button id="copy-draft" type="button">Copy message</button></div></div>
+      </form>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a href="#home" class="brand" aria-label="Sai Kiran, home"><svg class="icon icon-logo" aria-hidden="true" focusable="false"><use href="#i-logo"></use></svg><span>Sai Kiran<span class="brand-dot">.</span></span></a><span class="copyright">© <span id="year">2026</span> Sai Kiran</span><div class="footer-links"><a href="https://www.linkedin.com/in/6keran/" target="_blank" rel="noopener noreferrer" aria-label="Sai Kiran on LinkedIn"><svg class="icon icon-linkedin" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg></a><a href="mailto:KIRAN81232@GMAIL.COM" aria-label="Email Sai Kiran"><svg class="icon icon-mail" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg></a><a href="#home" aria-label="Back to top"><svg class="icon icon-up" aria-hidden="true" focusable="false"><use href="#i-up"></use></svg></a></div></div></footer>
+  <!-- PROJECT PREVIEWS -->
+  <!-- Project previews. Each data-project button opens its matching local demo. -->
+<style>
+  html.project-preview-open { overflow: hidden; }
+  #project-preview {
+    width: min(700px, calc(100% - 32px));
+    max-height: calc(100% - 32px);
+    max-height: calc(100dvh - 32px);
+    margin: auto;
+    padding: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    color: var(--text, #f3f2ff);
+    background: var(--panel, #131423);
+    border: 1px solid var(--line, #353748);
+    border-radius: 20px;
+    box-shadow: 0 40px 120px #06071966;
+    font: inherit;
+    text-align: left;
+  }
+  #project-preview::backdrop { background: rgb(4 5 16 / 78%); backdrop-filter: blur(8px); }
+  #project-preview [hidden] { display: none !important; }
+  #project-preview .pv-interior { padding: clamp(22px, 5vw, 36px); }
+  #project-preview .pv-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  #project-preview .pv-type { display: inline-flex; align-items: center; gap: 8px; color: var(--muted, #b8b8cc); font: 600 10px/1.5 var(--mono, monospace); letter-spacing: .13em; text-transform: uppercase; }
+  #project-preview .pv-type::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--mint, #a1f1dd); }
+  #project-preview h2 { margin: 7px 0 0; color: var(--text, #f3f2ff); font: 700 clamp(29px, 5vw, 46px)/1.06 var(--display, sans-serif); letter-spacing: -.05em; }
+  #project-preview p { color: inherit; }
+  #project-preview .pv-blurb { margin: 14px 0 22px; max-width: 59ch; color: var(--muted, #b8b8cc); font-size: 14px; line-height: 1.6; }
+  #project-preview button, #project-preview textarea, #project-preview input { font: inherit; }
+  #project-preview button { cursor: pointer; }
+  #project-preview .pv-dismiss { width: 42px; height: 42px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: transparent; border: 1px solid var(--line, #353748); color: var(--text, #f3f2ff); }
+  #project-preview .pv-dismiss:hover { border-color: currentColor; }
+  #project-preview :focus-visible, #project-preview .pv-radio:focus-visible + span { outline: 2px solid var(--accent, #a298ff); outline-offset: 4px; }
+  #project-preview fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  #project-preview .pv-label, #project-preview legend { display: block; margin: 0 0 8px; padding: 0; font-weight: 650; font-size: 13px; color: var(--text, #f3f2ff); line-height: 1.45; }
+  #project-preview .pv-editor { width: 100%; min-height: 128px; padding: 13px 15px; border: 1px solid var(--line, #353748); border-radius: 10px; resize: vertical; color: var(--text, #f3f2ff); background: var(--bg, #0c0d19); font-size: 14px; line-height: 1.55; }
+  #project-preview .pv-actions, #project-preview .pv-options { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+  #project-preview .pv-actions { margin-top: 10px; }
+  #project-preview .pv-button, #project-preview .pv-choice span { border: 1px solid var(--line, #353748); border-radius: 8px; background: transparent; color: var(--text, #f3f2ff); }
+  #project-preview .pv-button { padding: 9px 14px; min-height: 38px; font-family: inherit; font-size: 13px; font-weight: 600; line-height: 1.4; }
+  #project-preview .pv-primary { background: #c1b9ff; color: #17122c; border-color: #c1b9ff; }
+  #project-preview .pv-button:hover, #project-preview .pv-choice:hover span { border-color: var(--accent, #a298ff); }
+  #project-preview .pv-feedback { margin: 16px 0 0; color: var(--muted, #b8b8cc); font-size: 13px; line-height: 1.5; }
+  #project-preview .pv-checks { list-style: none; margin: 13px 0 0; padding: 0; display: grid; gap: 5px; }
+  #project-preview .pv-checks li { display: flex; gap: 10px; align-items: baseline; padding: 7px 0; font-size: 13px; line-height: 1.5; border-top: 1px solid var(--line, #353748); }
+  #project-preview .pv-checks b { flex: 0 0 57px; font: 600 11px/1.5 var(--mono, monospace); color: var(--accent, #a298ff); }
+  #project-preview .pv-checks [data-present="true"] b { color: var(--mint, #a1f1dd); }
+  #project-preview .pv-controls { display: flex; flex-wrap: wrap; gap: 18px 26px; margin-bottom: 17px; }
+  #project-preview .pv-choice { position: relative; cursor: pointer; }
+  #project-preview .pv-radio { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  #project-preview .pv-choice span { display: flex; gap: 6px; align-items: center; min-height: 34px; padding: 6px 10px; font-family: inherit; font-weight: 600; font-size: 12px; line-height: 1.35; }
+  #project-preview .pv-radio:checked + span { border-color: var(--accent, #a298ff); background: color-mix(in srgb, var(--accent, #a298ff) 16%, transparent); }
+  #project-preview .pv-swatch { width: 8px; height: 8px; border-radius: 50%; background: var(--swatch); }
+  #project-preview .pv-specimen { --sample-ink: #b9a4ff; --sample-deep: #342b52; --sample-pad: 20px; overflow: hidden; margin-top: 4px; padding: var(--sample-pad); border: 1px solid #464056; border-radius: 12px; color: #f5f3fb; background: radial-gradient(ellipse at top right, var(--sample-deep), transparent 72%), #171622; }
+  #project-preview .pv-specimen[data-palette="mint"] { --sample-ink: #8ee6cb; --sample-deep: #224c46; }
+  #project-preview .pv-specimen[data-palette="coral"] { --sample-ink: #ffae9e; --sample-deep: #55313d; }
+  #project-preview .pv-specimen[data-density="compact"] { --sample-pad: 12px; }
+  #project-preview .pv-specimen-top, #project-preview .pv-task, #project-preview .pv-chart-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  #project-preview .pv-specimen h3 { margin: 0; color: #f5f3fb; font: 600 22px/1.2 var(--display, sans-serif); letter-spacing: -.04em; }
+  #project-preview .pv-status { flex: 0 0 auto; color: var(--sample-ink); font: 600 10px/1.5 var(--mono, monospace); }
+  #project-preview .pv-status::before { content: ""; display: inline-block; width: 6px; height: 6px; background: var(--sample-ink); border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
+  #project-preview .pv-progress { height: 4px; background: #ffffff1c; overflow: hidden; border-radius: 4px; margin: var(--sample-pad) 0 2px; }
+  #project-preview .pv-progress::after { content: ""; display: block; width: 66.67%; height: 100%; background: var(--sample-ink); }
+  #project-preview .pv-task { border-bottom: 1px solid #ffffff21; padding: calc(var(--sample-pad) / 1.5) 0; color: #e4e0eb; font-size: 13px; line-height: 1.4; }
+  #project-preview .pv-task:last-child { padding-bottom: 0; border-bottom: 0; }
+  #project-preview .pv-task small { color: #c2bccd; font: 10px/1.5 var(--mono, monospace); }
+  #project-preview .pv-chart { padding: 16px; overflow: hidden; margin: 0; border-radius: 12px; border: 1px solid #344359; color: #edf5ff; background: linear-gradient(125deg, #102236, #14172c 75%); }
+  #project-preview .pv-chart-head { align-items: baseline; }
+  #project-preview .pv-chart-value { color: #f3f8ff; font: 650 clamp(25px, 5vw, 36px)/1.1 var(--display, sans-serif); letter-spacing: -.045em; }
+  #project-preview .pv-chart-unit { margin-left: 5px; color: #b9c6d9; font-size: 12px; }
+  #project-preview .pv-date { color: #acbfde; font: 10px/1.6 var(--mono, monospace); text-align: right; }
+  #project-preview .pv-chart svg { display: block; width: 100%; height: auto; margin: 12px 0 2px; overflow: visible; }
+  #project-preview .pv-chart figcaption { color: #bfd0e4; font-size: 12px; line-height: 1.5; }
+  #project-preview details { margin-top: 14px; color: var(--muted, #b8b8cc); font-size: 13px; line-height: 1.5; }
+  #project-preview summary { width: fit-content; cursor: pointer; color: var(--text, #f3f2ff); }
+  #project-preview .pv-table-wrap { max-height: 180px; overflow: auto; margin-top: 8px; }
+  #project-preview table { width: 100%; border-collapse: collapse; text-align: left; }
+  #project-preview th, #project-preview td { padding: 5px 10px; border-bottom: 1px solid var(--line, #353748); }
+  @media (max-width: 420px) {
+    #project-preview { width: calc(100% - 18px); max-height: calc(100dvh - 18px); border-radius: 14px; }
+    #project-preview .pv-interior { padding: 20px 16px; }
+    #project-preview .pv-controls { gap: 13px 20px; }
+    #project-preview .pv-specimen { --sample-pad: 15px; }
+  }
+</style>
+<dialog id="project-preview" aria-labelledby="pv-title" aria-describedby="pv-description">
+  <div class="pv-interior">
+    <div class="pv-head">
+      <div>
+        <span class="pv-type" id="pv-type"></span>
+        <h2 id="pv-title" tabindex="-1"></h2>
+      </div>
+      <button type="button" class="pv-dismiss" aria-label="Close project preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <p id="pv-description" class="pv-blurb"></p>
+
+    <section data-preview-panel="resume" aria-label="Résumé text review" hidden>
+      <form id="pv-resume-form">
+        <label class="pv-label" for="pv-resume-text">Résumé excerpt</label>
+        <textarea id="pv-resume-text" class="pv-editor" rows="4" maxlength="16000" required placeholder="Paste a project or experience bullet here."></textarea>
+        <div class="pv-actions">
+          <button type="submit" class="pv-button pv-primary">Review excerpt</button>
+          <button type="button" class="pv-button" id="pv-load-sample">Load sample</button>
+        </div>
+      </form>
+      <p class="pv-feedback" id="pv-resume-feedback" role="status" aria-live="polite"></p>
+      <ul class="pv-checks" id="pv-checklist"></ul>
+    </section>
+
+    <section data-preview-panel="forma" aria-label="Component system playground" hidden>
+      <div class="pv-controls">
+        <fieldset>
+          <legend>Palette</legend>
+          <div class="pv-options">
+            <label class="pv-choice"><input type="radio" class="pv-radio" name="pv-palette" value="violet" checked><span><i aria-hidden="true" class="pv-swatch" style="--swatch:#a68bfa"></i>Violet</span></label>
+            <label class="pv-choice"><input type="radio" class="pv-radio" name="pv-palette" value="mint"><span><i aria-hidden="true" class="pv-swatch" style="--swatch:#69c9a8"></i>Mint</span></label>
+            <label class="pv-choice"><input type="radio" class="pv-radio" name="pv-palette" value="coral"><span><i aria-hidden="true" class="pv-swatch" style="--swatch:#f89a89"></i>Coral</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Density</legend>
+          <div class="pv-options">
+            <label class="pv-choice"><input type="radio" class="pv-radio" name="pv-density" value="roomy" checked><span>Roomy</span></label>
+            <label class="pv-choice"><input type="radio" class="pv-radio" name="pv-density" value="compact"><span>Compact</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="pv-specimen" id="pv-specimen" data-palette="violet" data-density="roomy">
+        <div class="pv-specimen-top"><h3>Design review</h3><span class="pv-status">In progress</span></div>
+        <div class="pv-progress" role="progressbar" aria-label="Design review" aria-valuenow="2" aria-valuemin="0" aria-valuemax="3" aria-valuetext="2 of 3 tasks complete"></div>
+        <div class="pv-task"><span>Type scale</span><small>Approved</small></div>
+        <div class="pv-task"><span>Color tokens</span><small>Approved</small></div>
+        <div class="pv-task"><span>Interaction states</span><small>In review</small></div>
+      </div>
+    </section>
+
+    <section data-preview-panel="signal" aria-label="Sample event activity" hidden>
+      <div class="pv-controls">
+        <fieldset>
+          <legend>Observation window</legend>
+          <div class="pv-options">
+            <label class="pv-choice"><input class="pv-radio" type="radio" name="pv-window" value="7" checked><span>7 days</span></label>
+            <label class="pv-choice"><input class="pv-radio" type="radio" name="pv-window" value="28"><span>28 days</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <figure class="pv-chart">
+        <div class="pv-chart-head"><div><strong class="pv-chart-value" id="pv-total"></strong><span class="pv-chart-unit">events</span></div><span class="pv-date" id="pv-period"></span></div>
+        <svg viewBox="0 0 540 132" role="img" aria-labelledby="pv-chart-title pv-chart-description">
+          <title id="pv-chart-title">Daily sample events</title><desc id="pv-chart-description"></desc>
+          <defs><linearGradient id="pv-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#77c8ff" stop-opacity=".44"/><stop offset="1" stop-color="#8591fc" stop-opacity=".03"/></linearGradient><linearGradient id="pv-stroke"><stop stop-color="#61d3e9"/><stop offset=".65" stop-color="#88adff"/><stop offset="1" stop-color="#c6a3ff"/></linearGradient></defs>
+          <path d="M8 12h524M8 45h524M8 78h524M8 112h524" fill="none" stroke="#acbada" stroke-opacity=".18" stroke-dasharray="2 5"/>
+          <path id="pv-fill" fill="url(#pv-area)"/><path id="pv-line" stroke="url(#pv-stroke)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <circle id="pv-endpoint" r="4" fill="#e5d7ff" stroke="#383957" stroke-width="1.5"/>
+          <g fill="#adbbd3" font-family="monospace" font-size="11"><text x="8" y="130" id="pv-start"></text><text x="532" y="130" text-anchor="end">NOV 28</text></g>
+        </svg>
+        <figcaption id="pv-summary" aria-live="polite"></figcaption>
+      </figure>
+      <details><summary>View daily values</summary><div class="pv-table-wrap" tabindex="0" aria-label="Daily event counts"><table><thead><tr><th scope="col">Date</th><th scope="col">Events</th></tr></thead><tbody id="pv-daily"></tbody></table></div></details>
+    </section>
+  </div>
+</dialog>
+<script>
+  // Local, interactive samples for the three portfolio entries.
+  (() => {
+    const dialog = document.getElementById('project-preview');
+    const find = selector => dialog.querySelector(selector);
+    const projectCopy = {
+      resume: {
+        title: 'Smart Resume AI',
+        type: 'Interactive preview',
+        description: 'Try three writing checks on a résumé excerpt. This browser-only preview uses simple word patterns and keeps your text on this device.'
+      },
+      forma: {
+        title: 'Forma',
+        type: 'UI/UX concept',
+        description: 'Change the color palette and spacing to see how a single set of design tokens shapes a working component.'
+      },
+      signal: {
+        title: 'Signal',
+        type: 'Data visualization concept',
+        description: 'Explore daily activity across two time windows. The chart and daily breakdown use the same set of illustrative event counts.'
+      }
+    };
+    let lastOpener = null;
+
+    function openPreview(button) {
+      const key = button.dataset.project;
+      const copy = projectCopy[key];
+      if (!copy || dialog.open) return;
+      lastOpener = button;
+      find('#pv-title').textContent = copy.title;
+      find('#pv-type').textContent = copy.type;
+      find('#pv-description').textContent = copy.description;
+      dialog.querySelectorAll('[data-preview-panel]').forEach(panel => {
+        panel.hidden = panel.dataset.previewPanel !== key;
+      });
+      dialog.showModal();
+      document.documentElement.classList.add('project-preview-open');
+      dialog.scrollTop = 0;
+      find('#pv-title').focus({ preventScroll: true });
+    }
+
+    document.addEventListener('click', event => {
+      const opener = event.target.closest('button[data-project]');
+      if (opener) openPreview(opener);
+    });
+    function restoreOpener() {
+      if (dialog.open) return;
+      document.documentElement.classList.remove('project-preview-open');
+      if (lastOpener && lastOpener.isConnected) lastOpener.focus({ preventScroll: true });
+      lastOpener = null;
+    }
+    function closePreview() {
+      dialog.close();
+      restoreOpener();
+    }
+    find('.pv-dismiss').addEventListener('click', closePreview);
+    dialog.addEventListener('close', restoreOpener);
+    dialog.addEventListener('cancel', event => {
+      event.preventDefault();
+      closePreview();
+    });
+    // Count a backdrop click only if the pointer also began outside the dialog.
+    const outside = event => {
+      const rect = dialog.getBoundingClientRect();
+      return event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom;
+    };
+    let pressedBackdrop = false;
+    dialog.addEventListener('pointerdown', event => { pressedBackdrop = outside(event); });
+    dialog.addEventListener('click', event => {
+      if (pressedBackdrop && outside(event)) closePreview();
+      pressedBackdrop = false;
+    });
+
+    // Deterministic text review. Only examine the supplied excerpt for these patterns.
+    const sampleText = 'Built an analytics dashboard in React and Python to track weekly support trends. Reduced report preparation time by 30% for a student project team.';
+    const excerpt = find('#pv-resume-text');
+    const checklist = find('#pv-checklist');
+    const feedback = find('#pv-resume-feedback');
+    excerpt.value = sampleText;
+    const checks = [
+      {
+        test: /\b(built|created|developed|designed|led|improved|launched|implemented|optimized|automated|analyzed|tested|reduced|increased|published|maintained|shipped)\b/i,
+        found: 'Action verb detected.',
+        missing: 'Try an action verb such as “designed” or “built” to describe your contribution.'
+      },
+      {
+        test: /\b\d+(?:[.,]\d+)?\s*(?:%|percent\b|users?\b|hours?\b|days?\b|minutes?\b|seconds?\b|records?\b|projects?\b|clients?\b|teams?\b|requests?\b|tests?\b|reports?\b|features?\b|times\b)/i,
+        found: 'A quantity with a unit was detected.',
+        missing: 'Add a specific count, percentage, or time saving if you can verify it.'
+      },
+      {
+        test: /\b(react|typescript|javascript|node(?:\.js|js)?|python|figma|aws|sql|postgres(?:ql)?|power\s?bi|tableau|excel|pandas|docker|git|html|css|java|angular|vue|kotlin|swift|rust)\b/i,
+        found: 'A named technology was detected.',
+        missing: 'Name a relevant tool or language that you used.'
+      }
+    ];
+
+    function clearReview(message) {
+      checklist.replaceChildren();
+      feedback.textContent = message;
+      excerpt.setCustomValidity('');
+    }
+    find('#pv-load-sample').addEventListener('click', () => {
+      excerpt.value = sampleText;
+      clearReview('Sample loaded. Edit the excerpt or select Review excerpt.');
+      excerpt.focus();
+    });
+    excerpt.addEventListener('input', () => {
+      clearReview('Select Review excerpt to check your edits.');
+    });
+    find('#pv-resume-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const text = excerpt.value.trim();
+      if (!text) {
+        excerpt.setCustomValidity('Enter at least one word to review.');
+        excerpt.reportValidity();
+        return;
+      }
+      checklist.replaceChildren();
+      let present = 0;
+      checks.forEach(check => {
+        const matched = check.test.test(text);
+        if (matched) present += 1;
+        const row = document.createElement('li');
+        row.dataset.present = String(matched);
+        const state = document.createElement('b');
+        state.textContent = matched ? 'Found' : 'Try this';
+        row.append(state, document.createTextNode(matched ? check.found : check.missing));
+        checklist.append(row);
+      });
+      feedback.textContent = present + ' of ' + checks.length + ' writing signals found in your excerpt.';
+    });
+
+    // The two radio groups update the tokens on the visible component specimen.
+    const specimen = find('#pv-specimen');
+    find('[data-preview-panel="forma"]').addEventListener('change', event => {
+      if (event.target.name === 'pv-palette') specimen.dataset.palette = event.target.value;
+      if (event.target.name === 'pv-density') specimen.dataset.density = event.target.value;
+    });
+
+    // Daily event counts for a synthetic November. Both windows share a y-axis scale.
+    const dailyCounts = [25, 32, 27, 44, 35, 50, 46, 37, 52, 45, 61, 56, 68, 49, 63, 72, 65, 83, 69, 74, 59, 73, 56, 79, 67, 92, 78, 96];
+    function renderChart(days) {
+      const values = dailyCounts.slice(-days);
+      const start = dailyCounts.length - days + 1;
+      const total = values.reduce((sum, value) => sum + value, 0);
+      const peak = Math.max(...values);
+      const peakDay = start + values.indexOf(peak);
+      const points = values.map((value, index) => [
+        (8 + 524 * index / (days - 1)).toFixed(1),
+        (112 - value).toFixed(1)
+      ]);
+      const line = 'M' + points.map(point => point.join(' ')).join(' L');
+      const last = points[points.length - 1];
+      find('#pv-line').setAttribute('d', line);
+      find('#pv-fill').setAttribute('d', line + ' L532 112 L8 112 Z');
+      find('#pv-endpoint').setAttribute('cx', last[0]);
+      find('#pv-endpoint').setAttribute('cy', last[1]);
+      find('#pv-start').textContent = 'NOV ' + start;
+      find('#pv-total').textContent = total.toLocaleString('en-US');
+      find('#pv-period').textContent = 'Nov ' + start + '–28';
+      const summary = Math.round(total / days) + ' events per day on average. Peak of ' + peak + ' on Nov ' + peakDay + '.';
+      find('#pv-summary').textContent = summary;
+      find('#pv-chart-description').textContent = 'Nov ' + start + '–28. ' + total + ' total events. ' + summary;
+      const rows = values.map((value, index) => {
+        const tr = document.createElement('tr');
+        const day = document.createElement('th');
+        day.scope = 'row';
+        day.textContent = 'Nov ' + (start + index);
+        const number = document.createElement('td');
+        number.textContent = value;
+        tr.append(day, number);
+        return tr;
+      });
+      find('#pv-daily').replaceChildren(...rows);
+    }
+    find('[data-preview-panel="signal"]').addEventListener('change', event => {
+      if (event.target.name === 'pv-window') renderChart(Number(event.target.value));
+    });
+    renderChart(7);
+  })();
+</script>
+  <script>
+/* Portfolio interactions. The layout, navigation and demos work without a CDN. */
+(() => {
+  'use strict';
+  const root = document.documentElement;
+  const find = (selector, scope = document) => scope.querySelector(selector);
+  const all = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+  const motionOn = () => root.dataset.motion === 'on' && !reduced.matches;
+
+  // EDIT: ROLES — the first role stays visible when motion is paused.
+  const roles = ['Full-Stack Developer', 'UI/UX Designer', 'Data Scientist'];
+  // EDIT: METRICS — enter confirmed numbers here to display professional totals.
+  // An omitted count keeps the corresponding discipline/tool count from the HTML.
+  const metrics = { projectsCompleted: null, yearsExperience: null, clients: null };
+
+  function initMenu() {
+    const toggle = find('.menu-toggle');
+    const menu = find('#mobile-nav');
+    function setOpen(open, restoreFocus = false) {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menu.hidden = !open;
+      if (restoreFocus) toggle.focus();
+    }
+    toggle.addEventListener('click', () => setOpen(menu.hidden));
+    menu.addEventListener('click', event => { if (event.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !menu.hidden) setOpen(false, true);
+    });
+    document.addEventListener('click', event => {
+      if (!menu.hidden && !event.target.closest('.site-header')) setOpen(false);
+    });
+    matchMedia('(min-width:761px)').addEventListener('change', event => { if (event.matches) setOpen(false); });
+  }
+
+  function initPreferences() {
+    const theme = find('#theme-toggle');
+    const motion = find('#motion-toggle');
+    let userPaused = false;
+    function applyTheme() {
+      const light = root.dataset.theme === 'light';
+      const label = light ? 'Switch to dark theme' : 'Switch to light theme';
+      theme.setAttribute('aria-label', label);
+      theme.title = label;
+      find('meta[name="theme-color"]').content = light ? '#f6f6fc' : '#080a13';
+    }
+    function applyMotion() {
+      root.dataset.motion = reduced.matches || userPaused ? 'off' : 'on';
+      const label = reduced.matches ? 'Motion paused by your system preference' : (userPaused ? 'Resume motion' : 'Pause motion');
+      motion.setAttribute('aria-label', label);
+      motion.title = label;
+      motion.disabled = reduced.matches;
+      window.dispatchEvent(new Event('portfolio:motion'));
+    }
+    theme.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('sk-theme', root.dataset.theme); } catch {}
+      applyTheme();
+    });
+    motion.addEventListener('click', () => { userPaused = !userPaused; applyMotion(); });
+    reduced.addEventListener('change', applyMotion);
+    applyTheme();
+    applyMotion();
+  }
+
+  function initHeroType() {
+    const name = find('.hero-name');
+    if (motionOn() && !location.hash) {
+      const loader = find('.loader');
+      const percent = find('#load-number');
+      const start = performance.now();
+      loader.classList.add('running');
+      function tick(now) {
+        const ratio = Math.min((now - start) / 355, 1);
+        percent.textContent = String(Math.round(ratio * 100)).padStart(2, '0') + '%';
+        if (ratio < 1 && !document.hidden) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      setTimeout(() => loader.classList.remove('running'), 670);
+      if (name.animate) {
+        const letters = [...name.textContent].map((character, i) => {
+          const span = document.createElement('span');
+          span.className = 'letter';
+          span.textContent = character === ' ' ? '\u00a0' : character;
+          span.animate([{ transform:'translateY(15px)', opacity:.1 }, { transform:'none', opacity:1 }],
+            { duration:500, delay:315 + i*23, easing:'cubic-bezier(.16,.8,.3,1)', fill:'backwards' });
+          return span;
+        });
+        name.replaceChildren(...letters);
+      }
+    }
+    const role = find('#role');
+    let index = 0, timer = 0, visible = true;
+    function sync() {
+      clearInterval(timer);
+      if (!motionOn()) { index = 0; role.textContent = roles[0]; return; }
+      if (!visible || document.hidden) return;
+      timer = setInterval(() => {
+        index = (index + 1) % roles.length;
+        role.textContent = roles[index];
+        role.animate?.([{opacity:.25, transform:'translateY(3px)'}, {opacity:1, transform:'none'}], {duration:360, easing:'ease-out'});
+      }, 5100);
+    }
+    const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); });
+    observer.observe(role);
+    document.addEventListener('visibilitychange', sync);
+    window.addEventListener('portfolio:motion', sync);
+    sync();
+  }
+
+  function initNavigation() {
+    const sections = all('main section[id]');
+    const links = all('.desktop-nav a, .mobile-nav a');
+    const progress = find('#progress');
+    let pending = false, current = '';
+    function update() {
+      pending = false;
+      const height = document.documentElement.scrollHeight - innerHeight;
+      progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, scrollY / (height || 1))) + ')';
+      const marker = Math.min(innerHeight * .35, 230);
+      let id = sections[0].id;
+      for (const section of sections) if (section.getBoundingClientRect().top <= marker) id = section.id;
+      if (scrollY >= height - 3) id = sections.at(-1).id;
+      if (current === id) return;
+      current = id;
+      for (const link of links) {
+        if (link.hash === '#' + id) link.setAttribute('aria-current','location');
+        else link.removeAttribute('aria-current');
+      }
+    }
+    function queue() { if (!pending) { pending = true; requestAnimationFrame(update); } }
+    window.addEventListener('scroll', queue, {passive:true});
+    window.addEventListener('resize', queue);
+    new ResizeObserver(queue).observe(document.body);
+    update();
+  }
+
+  function initReveals() {
+    const targets = all('.reveal');
+    const shown = new WeakSet();
+    const animations = new Set();
+    let observer, usingGsap = false;
+    function reveal(element, order) {
+      if (shown.has(element)) return;
+      shown.add(element);
+      if (!motionOn()) return;
+      const delay = element.classList.contains('project-card') ? (order % 3) * .065 : 0;
+      if (usingGsap) {
+        window.gsap.fromTo(element, {y:17, opacity:.3}, {y:0, opacity:1, duration:.58, delay, ease:'power2.out', clearProps:'opacity,transform'});
+      } else if (element.animate) {
+        const animation = element.animate([{transform:'translateY(15px)',opacity:.35},{transform:'none',opacity:1}],
+          {duration:520, delay:delay*1000, easing:'cubic-bezier(.16,.72,.3,1)', fill:'backwards'});
+        animations.add(animation);
+        animation.onfinish = () => animations.delete(animation);
+      }
+    }
+    function enableGsap() {
+      if (usingGsap || !window.gsap || !window.ScrollTrigger) return;
+      usingGsap = true;
+      observer?.disconnect();
+      window.gsap.registerPlugin(window.ScrollTrigger);
+      targets.forEach((element, order) => {
+        if (!shown.has(element)) window.ScrollTrigger.create({
+          trigger:element, start:'top 96%', once:true, onEnter:() => reveal(element,order)
+        });
+      });
+      document.fonts?.ready.then(() => window.ScrollTrigger.refresh());
+    }
+    observer = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) {
+        reveal(entry.target, targets.indexOf(entry.target));
+        observer.unobserve(entry.target);
+      }
+    }, {rootMargin:'0px 0px -2%'});
+    targets.forEach(element => observer.observe(element));
+    window.addEventListener('portfolio:gsap', enableGsap);
+    window.addEventListener('portfolio:motion', () => {
+      if (motionOn()) return;
+      animations.forEach(animation => animation.cancel());
+      animations.clear();
+      if (usingGsap) { window.gsap.killTweensOf(targets); window.gsap.set(targets,{clearProps:'opacity,transform'}); }
+    });
+    enableGsap();
+  }
+
+  function initMetrics() {
+    const mapping = [
+      [find('.stat-row'), metrics.projectsCompleted, 'Projects completed'],
+      [find('#experience-stat'), metrics.yearsExperience, 'Years of experience'],
+      [find('#client-stat'), metrics.clients, 'Clients']
+    ];
+    for (const [row, value, label] of mapping) if (Number.isFinite(value) && value >= 0) {
+      const number = find('strong', row);
+      number.dataset.count = value;
+      number.textContent = String(value);
+      find('span',row).textContent = label;
+    }
+    const numbers = all('[data-count]');
+    function display(number, value) {
+      number.textContent = Number.isInteger(+number.dataset.count) ? String(Math.round(value)).padStart(2,'0') : value.toFixed(1);
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      const start = performance.now();
+      function step(now) {
+        const fraction = motionOn() && !document.hidden ? Math.min(1,(now-start)/800) : 1;
+        numbers.forEach(n => display(n, (1-(1-fraction)**3) * +n.dataset.count));
+        if (fraction < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }, {threshold:.25});
+    observer.observe(find('.stat-panel'));
+  }
+
+  function initSkillOrbit() {
+    const system = find('.orbital-system');
+    const tags = all('.satellite',system);
+    let time = .4, frame = 0, last = 0, inView = false;
+    function draw() {
+      const w = system.clientWidth, h = system.clientHeight;
+      tags.forEach((tag,i) => {
+        const angle = time + i * Math.PI * 2 / tags.length;
+        const depth = Math.sin(angle);
+        const x = Math.cos(angle) * w * .347;
+        const y = depth*h*.272 - Math.cos(angle)*h*.126;
+        const scale = .93 + depth*.105;
+        tag.style.transform = 'translate(-50%,-50%) translate3d('+x.toFixed(2)+'px,'+y.toFixed(2)+'px,'+(depth*12).toFixed(2)+'px) scale('+scale.toFixed(3)+')';
+        tag.style.zIndex = depth > 0 ? '2' : '0';
+      });
+      system.classList.add('ready');
+    }
+    function tick(now) {
+      if (last && now-last < 31) { frame=requestAnimationFrame(tick); return; }
+      if (last) time += Math.min(now-last,90)*.00013;
+      last=now; draw(); frame=requestAnimationFrame(tick);
+    }
+    function sync() {
+      cancelAnimationFrame(frame); last=0; draw();
+      if (!document.hidden && inView && motionOn()) frame=requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(([e])=>{inView=e.isIntersecting;sync();}).observe(system);
+    new ResizeObserver(draw).observe(system);
+    document.addEventListener('visibilitychange',sync);
+    window.addEventListener('portfolio:motion',sync);
+    draw();
+  }
+
+  function initPointerEffects() {
+    const ring=find('.cursor-ring'), dot=find('.cursor-dot');
+    let x=0,y=0,rx=0,ry=0,frame=0,active=false;
+    const allowed=()=>finePointer.matches && motionOn() && !document.hidden;
+    function end() {
+      active=false; cancelAnimationFrame(frame); frame=0;
+      ring.style.opacity=dot.style.opacity='0';
+      root.classList.remove('custom-pointer');
+    }
+    function follow() {
+      rx+=(x-rx)*.24; ry+=(y-ry)*.24;
+      ring.style.transform='translate('+rx+'px,'+ry+'px) translate(-50%,-50%)';
+      if (Math.abs(rx-x)+Math.abs(ry-y)>.25 && active) frame=requestAnimationFrame(follow);
+      else frame=0;
+    }
+    document.addEventListener('pointermove',event=>{
+      if (event.pointerType !== 'mouse' || !allowed() || event.target.closest('input,textarea,dialog')) { if(active)end(); return; }
+      x=event.clientX; y=event.clientY;
+      if (!active) {rx=x; ry=y; active=true;ring.style.opacity='.77';dot.style.opacity='1';root.classList.add('custom-pointer');}
+      dot.style.transform='translate('+x+'px,'+y+'px) translate(-50%,-50%)';
+      ring.classList.toggle('over',!!event.target.closest('a,button'));
+      if (!frame)frame=requestAnimationFrame(follow);
+    },{passive:true});
+    document.documentElement.addEventListener('pointerleave',end);
+    window.addEventListener('blur',end);window.addEventListener('portfolio:motion',end);
+    document.addEventListener('visibilitychange',end);
+    document.addEventListener('keydown',end);
+    const resetters=[];
+    all('.project-card,.magnetic').forEach(element=>{
+      const card=element.classList.contains('project-card');
+      function reset(){element.style.removeProperty('transform');element.style.removeProperty('translate');}
+      resetters.push(reset);
+      element.addEventListener('pointermove',event=>{
+        if (!allowed() || event.pointerType !== 'mouse') return;
+        const r=element.getBoundingClientRect(), u=(event.clientX-r.left)/r.width, v=(event.clientY-r.top)/r.height;
+        if(card){
+          element.style.setProperty('--px',u*100+'%');element.style.setProperty('--py',v*100+'%');
+          element.style.transform='rotateX('+((.5-v)*4.5)+'deg) rotateY('+((u-.5)*5)+'deg)';
+        }else element.style.translate=((u-.5)*6)+'px '+((v-.5)*5)+'px';
+      },{passive:true});
+      element.addEventListener('pointerleave',reset);
+    });
+    window.addEventListener('portfolio:motion',()=>resetters.forEach(reset=>reset()));
+    all('.button').forEach(button=>button.addEventListener('pointerdown',event=>{
+      if(!motionOn())return;
+      const rect=button.getBoundingClientRect(), ripple=document.createElement('span');
+      ripple.className='ripple';ripple.setAttribute('aria-hidden','true');
+      ripple.style.left=event.clientX-rect.left+'px';ripple.style.top=event.clientY-rect.top+'px';
+      button.append(ripple);setTimeout(()=>ripple.remove(),600);
+    }));
+  }
+
+  function initContact() {
+    const form=find('#contact-form'), panel=find('#form-success'), status=find('#draft-status');
+    const sender=find('#sender'), reply=find('#reply'), message=find('#message'), mailLink=find('#draft-again');
+    let draft='';
+    for(const field of [sender,message]) field.addEventListener('input',()=>field.setCustomValidity(''));
+    form.addEventListener('input',()=>{panel.hidden=true;find('#copy-fallback')?.remove();});
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      sender.setCustomValidity(sender.value.trim()?'':'Enter your name.');
+      message.setCustomValidity(message.value.trim()?'':'Enter a message.');
+      if(!form.reportValidity())return;
+      const name=sender.value.trim();
+      draft=message.value.trim()+'\n\n'+name+'\n'+reply.value.trim();
+      const address=find('#contact-email').getAttribute('href');
+      mailLink.href=address+'?subject='+encodeURIComponent('Portfolio enquiry from '+name)+'&body='+encodeURIComponent(draft);
+      panel.hidden=false;
+      status.textContent='✓ Draft prepared. Review and send it in your email app.';
+      mailLink.click();
+    });
+    find('#copy-draft').addEventListener('click',async()=>{
+      try {
+        await navigator.clipboard.writeText(draft);
+        status.textContent='✓ Message copied. Paste it into your email app.';
+      } catch {
+        let field=find('#copy-fallback');
+        if (!field) {field=document.createElement('textarea');field.id='copy-fallback';field.readOnly=true;field.setAttribute('aria-label','Email message to copy');panel.append(field);}
+        field.value=draft;field.focus();field.select();
+        status.textContent='Your message is selected. Use the copy command to copy it.';
+      }
+    });
+  }
+
+  initPreferences(); initMenu(); initHeroType(); initNavigation();
+  initReveals(); initMetrics(); initSkillOrbit(); initPointerEffects(); initContact();
+  find('#year').textContent = new Date().getFullYear();
+})();
+  </script>
+  <script>
+/* Parametric trefoil with elliptical ribs. Both renderers use the same mesh. */
+(() => {
+  'use strict';
+  let canvas = document.getElementById('sculpture');
+  const sky = document.getElementById('starfield'), starPen = sky.getContext('2d');
+  const TAU=Math.PI*2, N=174, M=18, verts=[], normals=[], faces=[], projected=[];
+  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+  const unit=v=>{const d=Math.hypot(...v)||1;return v.map(x=>x/d);};
+  const clamp=x=>Math.max(0,Math.min(1,x));
+  const point=t=>{const radius=1.47+.63*Math.cos(3*t);return [radius*Math.cos(2*t),radius*Math.sin(2*t),.86*Math.sin(3*t)];};
+  function rotate(v,ax,ay,az){
+    const cx=Math.cos(ax),sx=Math.sin(ax),cy=Math.cos(ay),sy=Math.sin(ay),cz=Math.cos(az),sz=Math.sin(az);
+    const a=v[1]*cx-v[2]*sx,b=v[1]*sx+v[2]*cx,c=v[0]*cy+b*sy;
+    return [c*cz-a*sz,c*sz+a*cz,-v[0]*sy+b*cy];
+  }
+  for(let i=0;i<N;i++){
+    const t=TAU*i/N, c=point(t), prev=point(t-.001), next=point(t+.001);
+    const tangent=unit(next.map((x,k)=>x-prev[k]));
+    const side=unit(cross(tangent,[0,0,1])), up=unit(cross(side,tangent));
+    for(let j=0;j<M;j++){
+      const a=TAU*j/M, n=unit(side.map((x,k)=>x*Math.cos(a)+up[k]*Math.sin(a)));
+      const radius=.345+.042*Math.sin(3*t+.6);
+      verts.push(c.map((x,k)=>x+radius*n[k]));normals.push(n);projected.push({});
+      const p=i*M+j, q=((i+1)%N)*M+j, r=((i+1)%N)*M+(j+1)%M,s=i*M+(j+1)%M;
+      faces.push({p,q,r,s,j,depth:0});
+    }
+  }
+  let width=1,height=1,dpr=1,age=0,x=0,y=0,tx=0,ty=0,inView=true,raf=0,last=0,lastDraw=0;
+  let renderer,mesh,scene,camera,pen,hasTried=false;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  const moving=()=>!reduced.matches&&document.documentElement.dataset.motion!=='off';
+  const art=canvas.parentElement;
+  const pose=()=>[.69+.09*Math.sin(age*.27)+y*.20, -.21+.12*Math.sin(age*.19)+x*.27, .34+.034*Math.sin(age*.23)];
+  const baseView=verts.map(v=>rotate(v,.69,-.21,.34));
+  const bounds=[0,1].map(k=>[Math.min(...baseView.map(v=>v[k])),Math.max(...baseView.map(v=>v[k]))]);
+  const mid=bounds.map(a=>(a[0]+a[1])*.5);
+  const scale=()=>Math.min(width*.93/(bounds[0][1]-bounds[0][0]),height*.87/(bounds[1][1]-bounds[1][0]));
+  function setCanvas(newCanvas){canvas.replaceWith(newCanvas);canvas=newCanvas;}
+  function initWebGL(){
+    if(hasTried||!window.THREE)return;
+    hasTried=true;
+    const T=window.THREE, next=canvas.cloneNode(false);
+    try{
+      renderer=new T.WebGLRenderer({canvas:next,antialias:true,alpha:true,powerPreference:'low-power'});
+      renderer.setClearColor(0,0);scene=new T.Scene();camera=new T.OrthographicCamera(-1,1,1,-1,.1,45);
+      const geo=new T.BufferGeometry(),positions=[],lights=[],coord=[],index=[];
+      for(let i=0;i<=N;i++)for(let j=0;j<=M;j++){
+        const k=(i%N)*M+j%M;
+        positions.push(...verts[k]);lights.push(...normals[k]);coord.push(i/N,j/M);
+        if(i<N&&j<M){const a=i*(M+1)+j,b=a+M+1;index.push(a,b,a+1,b,b+1,a+1);}
+      }
+      geo.setAttribute('position',new T.Float32BufferAttribute(positions,3));
+      geo.setAttribute('normal',new T.Float32BufferAttribute(lights,3));
+      geo.setAttribute('uv',new T.Float32BufferAttribute(coord,2));geo.setIndex(index);
+      const material=new T.ShaderMaterial({side:T.DoubleSide,extensions:{derivatives:true},
+        vertexShader:'varying vec3 norm; varying vec2 grid; varying float tint; void main(){norm=normalMatrix*normal;grid=uv;tint=position.x*.23+.53;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+        fragmentShader:`varying vec3 norm; varying vec2 grid; varying float tint;
+        float lineAt(float pos,float w){float dist=abs(fract(pos+.5)-.5);return 1.-smoothstep(w,w+min(.26,fwidth(pos)*.7),dist);}
+        void main(){
+          vec3 n=normalize(norm);float k=clamp(tint,0.,1.);
+          vec3 ice=mix(vec3(.22,.76,1.),vec3(.74,.48,1.),k);
+          float key=max(0.,dot(n,normalize(vec3(-.48,.67,.6)))), side=max(0.,dot(n,normalize(vec3(.75,-.25,.63))));
+          float edge=pow(1.-abs(n.z),1.75), shine=pow(key,10.), rim=pow(side,7.);
+          float rib=lineAt(grid.x*174.,.055),warp=lineAt(grid.y*18.,.025);
+          vec3 col=mix(vec3(.025,.042,.105),vec3(.094,.050,.18),k)+ice*(.26*key+.18*side+.65*shine+.28*rim+.34*edge);
+          col+=ice*(rib*(.21+.44*edge+.23*key)+warp*.13)+vec3(.68,.64,.7)*shine*.32;
+          gl_FragColor=vec4(col,1.);
+        }`});
+      mesh=new T.Mesh(geo,material);mesh.rotation.order='ZYX';scene.add(mesh);camera.position.z=10;
+      setCanvas(next);pen=null;canvas.dataset.renderer='three';resize();
+    }catch{renderer?.dispose();renderer=null;}
+  }
+  function resize(){
+    width=art.clientWidth;height=art.clientHeight;
+    dpr=Math.min(devicePixelRatio||1,1.75);
+    if(renderer){
+      renderer.setPixelRatio(dpr);renderer.setSize(width,height,false);
+      const s=scale();
+      camera.left=-width/(2*s);camera.right=-camera.left;camera.top=height/(2*s);camera.bottom=-camera.top;
+      camera.updateProjectionMatrix();
+    }else{
+      if(!pen){pen=canvas.getContext('2d');canvas.dataset.renderer='canvas';}
+      canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
+    }
+    lastDraw=0;draw();
+  }
+  function draw(){
+    if(width<2||height<2||document.hidden)return;
+    const a=pose(), bob=moving()?Math.sin(age*.39)*.038:0;
+    if(renderer){
+      mesh.rotation.set(...a,'ZYX');mesh.position.set(-mid[0],-mid[1]+bob,0);renderer.render(scene,camera);return;
+    }
+    if(!pen)return;
+    const s=scale(), cx=width/2-mid[0]*s, cy=height/2+(mid[1]-bob)*s;
+    pen.setTransform(dpr,0,0,dpr,0,0);pen.clearRect(0,0,width,height);
+    for(let i=0;i<verts.length;i++){
+      const v=rotate(verts[i],...a),n=rotate(normals[i],...a),p=projected[i];
+      p.x=cx+v[0]*s;p.y=cy-v[1]*s;p.z=v[2];p.n=n;
+    }
+    for(const f of faces)f.depth=(projected[f.p].z+projected[f.q].z+projected[f.r].z+projected[f.s].z)*.25;
+    faces.sort((a,b)=>a.depth-b.depth);
+    for(const f of faces){
+      const p=projected[f.p],q=projected[f.q],r=projected[f.r],v=projected[f.s];
+      if(p.n[2]+q.n[2]+r.n[2]+v.n[2]<-.09)continue;
+      const n=unit(p.n.map((c,k)=>c+r.n[k])),k=clamp(.53+verts[f.p][0]*.23);
+      const key=Math.max(0,-.48*n[0]+.67*n[1]+.6*n[2]),side=Math.max(0,.75*n[0]-.25*n[1]+.63*n[2]);
+      const edge=(1-Math.abs(n[2]))**1.75,shine=key**10, intensity=.26*key+.18*side+.65*shine+.28*side**7+.34*edge;
+      const ice=[ .22+.52*k,.76-.28*k,1 ];
+      const rgb=[.025+.069*k,.042+.008*k,.105+.075*k].map((b,j)=>Math.min(255,Math.round(255*(b+ice[j]*intensity+.22*shine))));
+      const color='rgb('+rgb.join(',')+')';
+      pen.beginPath();pen.moveTo(p.x,p.y);pen.lineTo(q.x,q.y);pen.lineTo(r.x,r.y);pen.lineTo(v.x,v.y);pen.closePath();
+      pen.fillStyle=pen.strokeStyle=color;pen.lineWidth=.68;pen.fill();pen.stroke();
+      pen.beginPath();pen.moveTo(p.x,p.y);pen.lineTo(v.x,v.y);
+      pen.strokeStyle='rgba('+ice.map(c=>Math.round(c*255)).join(',')+','+(.35+.38*edge+.15*key)+')';pen.lineWidth=.78;pen.stroke();
+      pen.beginPath();pen.moveTo(p.x,p.y);pen.lineTo(q.x,q.y);pen.lineWidth=.52;pen.strokeStyle='rgba(199,199,255,.19)';pen.stroke();
+    }
+  }
+  // A seeded field keeps the same constellations across resizes.
+  let seed=7123;function random(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+  const stars=Array.from({length:80},()=>({x:random(),y:random(),z:random(),r:.35+.75*random()}));
+  let sw,sh,sd,skyTime=0,skyLast=0;
+  function skySize(){sw=innerWidth;sh=innerHeight;sd=Math.min(1.5,devicePixelRatio||1);sky.width=Math.round(sw*sd);sky.height=Math.round(sh*sd);drawSky();}
+  function drawSky(){
+    if(!starPen||document.hidden)return;
+    starPen.setTransform(sd,0,0,sd,0,0);starPen.clearRect(0,0,sw,sh);
+    const light=document.documentElement.dataset.theme==='light';
+    const count=Math.min(80,Math.round(sw*sh/11500));
+    for(let i=0;i<count;i++){
+      const p=stars[i],y=((p.y*sh+sh*30-scrollY*(.015+p.z*.023)-skyTime*(.06+p.z*.09))%sh+sh)%sh;
+      starPen.fillStyle=light?'rgba(81,77,132,'+(.22+p.z*.29)+')':'rgba(192,204,244,'+(.19+p.z*.55)+')';
+      starPen.beginPath();starPen.arc(p.x*sw,y,p.r,0,TAU);starPen.fill();
+    }
+  }
+  function tick(now){
+    const dt=Math.min(65,now-(last||now));last=now;skyTime+=dt*.01;
+    if(inView){age+=dt*.001;x+=(tx-x)*.06;y+=(ty-y)*.06;
+      if(now-lastDraw>(renderer?32:65)){lastDraw=now;draw();}}
+    if(now-skyLast>100){drawSky();skyLast=now;}
+    raf=requestAnimationFrame(tick);
+  }
+  function sync(){cancelAnimationFrame(raf);last=0;if(document.hidden)return;draw();drawSky();if(moving())raf=requestAnimationFrame(tick);}
+  art.addEventListener('pointermove',e=>{if(!moving()||e.pointerType==='touch')return;const r=art.getBoundingClientRect();tx=(e.clientX-r.left)/r.width*2-1;ty=(e.clientY-r.top)/r.height*2-1;},{passive:true});
+  art.addEventListener('pointerleave',()=>{tx=ty=0;});
+  new ResizeObserver(resize).observe(art);new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;}).observe(art);
+  new MutationObserver(drawSky).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  window.addEventListener('resize',skySize);window.addEventListener('portfolio:three',initWebGL);
+  window.addEventListener('portfolio:motion',sync);document.addEventListener('visibilitychange',sync);
+  initWebGL();resize();skySize();sync();
+})();
+  </script>
+</body>
+</html>
